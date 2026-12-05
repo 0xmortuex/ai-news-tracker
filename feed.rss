@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI News Tracker: top stories</title>
+  <link>https://0xmortuex.github.io/ai-news-tracker/</link>
+  <description>The highest-scoring AI stories of the last 3 days, one entry per story. Title, link and a short excerpt only.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 05 Dec 2026 20:45:15 GMT</lastBuildDate>
+  <generator>ai-news-tracker/stories-1</generator>
+  <atom:link href="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>New model on Hugging Face: Qwen/Qwen4-35B-A3B</title>
+    <link>https://huggingface.co/Qwen/Qwen4-35B-A3B</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-3e522664</guid>
+    <pubDate>Thu, 03 Dec 2026 02:45:46 GMT</pubDate>
+    <description>4 sources: Hugging Face: Qwen models, Hugging Face Blog, Pandaily, Techmeme. image-text-to-text · 5085 likes · 63617 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Alibaba</category>
+    <category>Hugging Face</category>
+    <category>Qwen4-35B-A3B</category>
+    <category>Qwen 4</category>
+  </item>
+  <item>
+    <title>Quoting Joint statement from OpenAI and Anthropic</title>
+    <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-0df03e92</guid>
+    <pubDate>Sat, 05 Dec 2026 18:13:53 GMT</pubDate>
+    <description>2 sources: Hacker News: OpenAI (50+ points), Simon Willison. In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>Anthropic</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade</title>
+    <link>https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-ef322745</guid>
+    <pubDate>Sat, 05 Dec 2026 20:04:56 GMT</pubDate>
+    <description>The Decoder. In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What&apos;s new is a concrete deadline: both plan to transition their own systems to NIST post-quantum…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>security</category>
+    <category>safety</category>
+    <category>policy</category>
+    <category>Anthropic</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Ollama v0.40.22</title>
+    <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-81e9c2e3</guid>
+    <pubDate>Sat, 05 Dec 2026 16:41:42 GMT</pubDate>
+    <description>Ollama releases. What&apos;s Changed renderers: advertise only Qwen4&apos;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Ollama</category>
+    <category>EmbeddingGemma 2</category>
+    <category>Qwen 4</category>
+  </item>
+  <item>
+    <title>OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</title>
+    <link>https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-6f41ecd4</guid>
+    <pubDate>Sat, 05 Dec 2026 20:22:40 GMT</pubDate>
+    <description>TechCrunch AI. OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>security</category>
+    <category>safety</category>
+    <category>Anthropic</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</title>
+    <link>https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-b6a5def6</guid>
+    <pubDate>Wed, 02 Dec 2026 19:43:05 GMT</pubDate>
+    <description>3 sources: Ars Technica AI, The Decoder, DonanimHaber. Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate. The company says Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than its predecessor, and can speak up unprompted when the camera view changes. It ranks…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Google</category>
+    <category>Gemini 4 Live</category>
+  </item>
+  <item>
+    <title>YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts</title>
+    <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-009b9afc</guid>
+    <pubDate>Sat, 05 Dec 2026 18:51:03 GMT</pubDate>
+    <description>TechCrunch AI. YouTube stopped short of removing or fully demonetizing AI-generated music.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>product</category>
+    <category>pricing</category>
+  </item>
+  <item>
+    <title>Anthropic and OpenAI confirm their researchers found &quot;weaknesses in some of the cryptography that protects the internet&quot;, but the findings don&apos;t affect NIST PQC (Anthropic)</title>
+    <link>https://www.techmeme.com/261205/p12#a261205p12</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-096a836c</guid>
+    <pubDate>Sat, 05 Dec 2026 17:35:01 GMT</pubDate>
+    <description>Techmeme. Anthropic : Anthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don&apos;t affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+    <category>Anthropic</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>YouTube cuts &quot;fully AI&quot; songs from music subscription payouts and adds voice-mimicry detection for artists</title>
+    <link>https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-2d0d9222</guid>
+    <pubDate>Sat, 05 Dec 2026 14:01:59 GMT</pubDate>
+    <description>The Decoder. YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists&apos; singing voices. Universal Music executive Michael Nash welcomes the move, saying fans…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>product</category>
+    <category>pricing</category>
+  </item>
+  <item>
+    <title>OpenAI&apos;s latest AI models can now break into a complex simulated network without any human help</title>
+    <link>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-415c763e</guid>
+    <pubDate>Sat, 05 Dec 2026 10:29:04 GMT</pubDate>
+    <description>The Decoder. The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>security</category>
+    <category>safety</category>
+    <category>OpenAI</category>
+    <category>GPT-6-Astra</category>
+    <category>GPT-6.2-Astra</category>
+  </item>
+  <item>
+    <title>Claude Code v2.1.337</title>
+    <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.337</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-994f4088</guid>
+    <pubDate>Fri, 04 Dec 2026 19:25:32 GMT</pubDate>
+    <description>Claude Code releases. What&apos;s changed Added overflowY=&quot;scroll&quot; for a mod&apos;s pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod&apos;s Markdown Added /plugin install &lt;git address&gt; in the terminal: type or paste a git@ , https:// or owner/repo address to…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Anthropic</category>
+    <category>Claude Code</category>
+  </item>
+  <item>
+    <title>Anthropic refuses to give the UK Parliament an unredacted METR safety report</title>
+    <link>https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-878133d1</guid>
+    <pubDate>Sat, 05 Dec 2026 10:12:38 GMT</pubDate>
+    <description>The Decoder. Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>Anthropic</category>
+  </item>
+  <item>
+    <title>OpenAI mcpfs: MCP Filesystem Tools</title>
+    <link>https://github.com/openai/mcpfs</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-7dc5a458</guid>
+    <pubDate>Sat, 05 Dec 2026 13:06:08 GMT</pubDate>
+    <description>Hacker News: OpenAI (50+ points). 93 points · 48 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>tooling</category>
+    <category>OpenAI</category>
+    <category>Model Context Protocol</category>
+  </item>
+  <item>
+    <title>Quoting Lawrence Lessig</title>
+    <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-211e006d</guid>
+    <pubDate>Sat, 05 Dec 2026 06:14:18 GMT</pubDate>
+    <description>Simon Willison. The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>Ollama v0.40.21</title>
+    <link>https://github.com/ollama/ollama/releases/tag/v0.40.21</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-0153d000</guid>
+    <pubDate>Fri, 04 Dec 2026 05:22:25 GMT</pubDate>
+    <description>Ollama releases. Qwen4-35B-A3B Alibaba&apos;s new Qwen4-35B-A3B is now available. What&apos;s Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field in show api by @mintlify [bot] in #20125 New Contributors…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Alibaba</category>
+    <category>Meta</category>
+    <category>NVIDIA</category>
+    <category>Ollama</category>
+  </item>
+  <item>
+    <title>Joint statement on transition to post-quantum cryptography</title>
+    <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-6d26d3d5</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+    <description>2 sources: Anthropic News (third-party scrape), Hacker News: OpenAI (50+ points).</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>product</category>
+    <category>Anthropic</category>
+  </item>
+  <item>
+    <title>Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president (Alicia Diaz/Bloomberg)</title>
+    <link>https://www.techmeme.com/261204/p48#a261204p48</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-0f2625e9</guid>
+    <pubDate>Sat, 05 Dec 2026 02:30:01 GMT</pubDate>
+    <description>Techmeme. Alicia Diaz / Bloomberg : Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president — Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that Commerce Secretary Howard…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+    <category>NVIDIA</category>
+  </item>
+  <item>
+    <title>Nvidia says it can&apos;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&apos;s relationships with staffers; NVDA closed down 7.8% (Jordan Novet/CNBC)</title>
+    <link>https://www.techmeme.com/261204/p36#a261204p36</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-b4cb852c</guid>
+    <pubDate>Fri, 04 Dec 2026 22:06:59 GMT</pubDate>
+    <description>Techmeme. Jordan Novet / CNBC : Nvidia says it can&apos;t meet its 10-Q filing deadline and requested an SEC extension as its board probes Huang&apos;s relationships with staffers; NVDA closed down 7.8% — Nvidia said on Friday that it will miss the deadline for submitting its quarterly earnings…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+    <category>tooling</category>
+    <category>NVIDIA</category>
+  </item>
+  <item>
+    <title>Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015</title>
+    <link>https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-4702af0d</guid>
+    <pubDate>Fri, 04 Dec 2026 17:56:52 GMT</pubDate>
+    <description>The Decoder. Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Flux 3.1 Image</category>
+  </item>
+  <item>
+    <title>Lawyers see Jensen Huang&apos;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)</title>
+    <link>https://www.techmeme.com/261205/p13#a261205p13</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-c3e39935</guid>
+    <pubDate>Sat, 05 Dec 2026 19:55:01 GMT</pubDate>
+    <description>Techmeme. Bloomberg : Lawyers see Jensen Huang&apos;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors — As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>NVIDIA</category>
+  </item>
+  <item>
+    <title>OpenAI CFO says its ad business &quot;annualized a $3B run rate&quot; off Cyber Monday, &quot;less than a month&quot; after hitting $2B, but &quot;it will take a bit&quot; to become steady (Julie Bort/TechCrunch)</title>
+    <link>https://www.techmeme.com/261205/p11#a261205p11</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-cb625f64</guid>
+    <pubDate>Sat, 05 Dec 2026 16:45:01 GMT</pubDate>
+    <description>Techmeme. Julie Bort / TechCrunch : OpenAI CFO says its ad business “annualized a $3B run rate” off Cyber Monday, “less than a month” after hitting $2B, but “it will take a bit” to become steady — OpenAI had reached about $50 billion in annualized revenue by the end of November, sources…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>ComfyUI v0.47.3</title>
+    <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.3</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9e1abab6</guid>
+    <pubDate>Sat, 05 Dec 2026 01:53:05 GMT</pubDate>
+    <description>ComfyUI releases.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>ComfyUI</category>
+  </item>
+  <item>
+    <title>My OpenAI Dot made a discovery without me asking</title>
+    <link>https://echo.ls/dots-cwc/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-0b46e5a9</guid>
+    <pubDate>Sat, 05 Dec 2026 00:32:42 GMT</pubDate>
+    <description>Hacker News: OpenAI (50+ points). 787 points · 404 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony (Reuters)</title>
+    <link>https://www.techmeme.com/261204/p42#a261204p42</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-08147608</guid>
+    <pubDate>Sat, 05 Dec 2026 00:16:34 GMT</pubDate>
+    <description>Techmeme. Reuters : The US House Foreign Affairs and China Select Committees release the transcript of Jensen Huang&apos;s closed-door testimony — US lawmakers on Friday released a transcript of Nvidia (NVDA.O) CEO Jensen Huang&apos;s testimony earlier in the week to two House of Representatives…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+    <category>NVIDIA</category>
+  </item>
+  <item>
+    <title>YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of &quot;low-effort music&quot; that is pulling &quot;money away from human artists&quot; (Anna Nicolaou/Financial Times)</title>
+    <link>https://www.techmeme.com/261204/p35#a261204p35</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-6fe870cc</guid>
+    <pubDate>Fri, 04 Dec 2026 21:45:02 GMT</pubDate>
+    <description>Techmeme. Anna Nicolaou / Financial Times : YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of “low-effort music” that is pulling “money away from human artists” — Platform says ‘low-effort music’ has been drawing money away from artists</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>product</category>
+    <category>pricing</category>
+  </item>
+  <item>
+    <title>November sponsors-only newsletter</title>
+    <link>https://simonwillison.net/2026/Dec/4/november/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-d0adb3ec</guid>
+    <pubDate>Fri, 04 Dec 2026 18:48:52 GMT</pubDate>
+    <description>Simon Willison. I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny&apos;s Podcast My month of Claude Fable 5.2…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>Anthropic</category>
+    <category>Claude Fable 5.2</category>
+  </item>
+  <item>
+    <title>Transformers Release v5.26.0</title>
+    <link>https://github.com/huggingface/transformers/releases/tag/v5.26.0</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-b797edd3</guid>
+    <pubDate>Fri, 04 Dec 2026 12:19:57 GMT</pubDate>
+    <description>Transformers releases. New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Alibaba</category>
+    <category>Hugging Face</category>
+    <category>Qwen 4</category>
+  </item>
+  <item>
+    <title>Source: the White House&apos;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors (Ashley Gold/Semafor)</title>
+    <link>https://www.techmeme.com/261203/p65#a261203p65</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-b0840a4d</guid>
+    <pubDate>Fri, 04 Dec 2026 01:20:05 GMT</pubDate>
+    <description>Techmeme. Ashley Gold / Semafor : Source: the White House&apos;s AI task force and AI companies agreed to a December 31 deadline for frontier labs to set up safety teams and engage external auditors — THE SCOOP — The Trump administration&apos;s AI task force chairs agreed on Thursday to set…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research</title>
+    <link>https://huggingface.co/papers/2612.03329</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-e590b56b</guid>
+    <pubDate>Tue, 01 Dec 2026 19:00:00 GMT</pubDate>
+    <description>2 sources: Hugging Face Daily Papers, arXiv cs.LG (LLM-filtered). Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>research</category>
+  </item>
+  <item>
+    <title>llama.cpp release b13005</title>
+    <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13005</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-cdd014e1</guid>
+    <pubDate>Sat, 05 Dec 2026 10:59:45 GMT</pubDate>
+    <description>llama.cpp releases. qwen4exp : normalize the MTP hidden input over the full hc*n_embd width ( #33778 ) The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one RMSNorm over the whole hc n_embd residual and…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>tooling</category>
+    <category>Meta</category>
+    <category>Qwen 4</category>
+    <category>vLLM</category>
+    <category>llama.cpp</category>
+  </item>
+</channel>
+</rss>
