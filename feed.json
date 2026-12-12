@@ -1,0 +1,3151 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "AI News Tracker",
+ "home_page_url": "https://0xmortuex.github.io/ai-news-tracker/",
+ "feed_url": "https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.json",
+ "description": "Deduplicated, tagged and scored AI news. Title, link and a short excerpt only.",
+ "language": "en",
+ "items": [
+  {
+   "id": "943724bbaa1ed4a9",
+   "url": "https://www.teknoblog.com/homeview-27-3-sohbet-uygulamalarini-aciyor/",
+   "title": "Apple HomeView 27.3, ChatGPT ve Claude desteği ekliyor",
+   "content_text": "Apple, akıllı ev ekranı HomeView için 27.3 yazılımını yayımladı. Güncellemenin sürüm notlarına göre, eşleştirilen iPhone iOS 27.3 veya üzerini çalıştırıyorsa desteklenen üçüncü taraf sesli sohbet uygulamaları HomeView ekranında otomatik olarak görünüyor. Bu desteğe sahip…",
+   "date_published": "2026-12-12T07:25:00Z",
+   "authors": [
+    {
+     "name": "Teknoblog"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "Anthropic",
+    "Apple",
+    "OpenAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-c15a44bb",
+    "importance": 10,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic",
+     "Apple",
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "895a44341a197972",
+   "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+   "title": "Huawei projects tenfold surge in Ascend AI chip shipments despite US export controls",
+   "content_text": "Huawei Technologies expects shipments of its Ascend artificial intelligence chips to grow tenfold over the next five years after surpassing 1 million units in 2026, underscoring the critical role it plays in China’s push for tech self-sufficiency. The Shenzhen-based tech giant…",
+   "date_published": "2026-12-12T07:19:18Z",
+   "authors": [
+    {
+     "name": "SCMP Tech"
+    }
+   ],
+   "tags": [
+    "policy",
+    "china",
+    "chips",
+    "regulation"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-b3a6eced",
+    "importance": 18,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "chips",
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "2191acc5af76fced",
+   "url": "https://pandaily.com/cas-space-lihong-2-robotphoenix-reagent-handling-robot-2027",
+   "title": "CAS Space Plans 2027 Lihong-2 Suborbital Flight Carrying Robotphoenix Reagent-Handling Robot",
+   "content_text": "CAS Space plans a 2027 first flight of its Lihong-2 suborbital vehicle carrying a Robotphoenix reagent-handling robot that runs a grasp, identify, centrifuge and recover sequence on its own.",
+   "date_published": "2026-12-12T07:15:15Z",
+   "authors": [
+    {
+     "name": "Pandaily"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-5a9e490e",
+    "importance": 18,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "18970639fb0cfcff",
+   "url": "https://www.techmeme.com/261212/p8#a261212p8",
+   "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock (Meir Orbach/CTech)",
+   "content_text": "Meir Orbach / CTech : Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock — Gen Labs had raised $34 million from investors including a16z crypto before being acquired. Its…",
+   "date_published": "2026-12-12T07:15:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "funding",
+    "funding",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e9809266",
+    "importance": 28,
+    "breaking": false,
+    "kind": "funding",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "funding",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "06ed29d8c7de8591",
+   "url": "https://www.donanimhaber.com/google-dan-8-saate-kadar-ses-kaydini-yaziya-doken-yapay-zeka--214081",
+   "title": "Google'dan 8 saate kadar ses kaydını yazıya döken yapay zeka",
+   "content_text": "Google, Gemini için geliştirdiği yeni ses modelleriyle 8 saate kadar kayıtları metne dönüştürebiliyor. Daha hızlı ve doğru olan modellerin Türkçe dil desteği de bulunuyor.",
+   "date_published": "2026-12-12T07:00:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Google"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-814bd1bf",
+    "importance": 10,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Google"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "bdfdc14543d93573",
+   "url": "https://shiftdelete.net/abd-ordusu-otonom-kamyon-carnegie-robotics-atv-s-sozlesmesi",
+   "title": "ABD Ordusu'ndan otonom kamyon için dev sözleşme",
+   "content_text": "ABD Ordusu, sürücüsüz lojistik araç programı ATV-S için Carnegie Robotics'e yaklaşık 606 milyon dolarlık ilk üretim sözleşmesini verdi. Şirket, askeri kamyonları otonom hale getirecek yazılım kitleri sağlayacak.",
+   "date_published": "2026-12-12T06:43:20Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-2ea6ea95",
+    "importance": 10,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "1ee4e58131b37d78",
+   "url": "https://www.teknoblog.com/chatgptnin-arkasindaki-dunya-yapay-zeka-imparatorlugu-ne-anlatiyor/",
+   "title": "ChatGPT’nin arkasındaki dünya: Yapay Zekâ İmparatorluğu ne anlatıyor?",
+   "content_text": "Karen Hao’nun Türkçeye çevrilen kitabı, OpenAI’ın yükselişini yönetim kurulu krizinden veri merkezlerine ve eğitim verisinin arkasındaki insan emeğine uzanan bir hikâyeyle anlatıyor. ChatGPT’nin arkasındaki dünya: Yapay Zekâ İmparatorluğu ne anlatıyor? haberi ilk önce Teknoblog…",
+   "date_published": "2026-12-12T06:42:20Z",
+   "authors": [
+    {
+     "name": "Teknoblog"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-38abae78",
+    "importance": 10,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "bc12102503352e40",
+   "url": "https://www.techmeme.com/261212/p4#a261212p4",
+   "title": "Mercor denies selling reasoning \"traces\" of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue (The Economist)",
+   "content_text": "The Economist : Mercor denies selling reasoning “traces” of frontier US models to Chinese labs, and says it's winding down its China business, which is <1% of its revenue — The race to develop artificial intelligence is, in part, one giant test-taking operation.",
+   "date_published": "2026-12-12T06:35:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-2eb53925",
+    "importance": 28,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "247799bd06386dab",
+   "url": "https://www.techmeme.com/261212/p3#a261212p3",
+   "title": "Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations (Bloomberg)",
+   "content_text": "Bloomberg : Huawei expects its 2026 business scale to exceed a record ~$150B, and says its Ascend AI chip shipments have topped 1M this year, beating expectations — Huawei Technologies Co.'s shipments of its Ascend AI computing products exceeded 1 million in 2026, beating…",
+   "date_published": "2026-12-12T06:20:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "chips"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-ec37a412",
+    "importance": 35,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "chips"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8d1204f2e12f88a6",
+   "url": "https://www.scmp.com/tech/big-tech/article/3377813/global-ai-fears-reach-fever-pitch-china-races-recruit-safety-engineers",
+   "title": "As global AI fears reach fever pitch, China races to recruit safety engineers",
+   "content_text": "China’s AI talent war is opening a new front: the race to hire researchers who can make advanced systems safer as well as more capable. Tech giant ByteDance is offering annual base salaries of up to US$588,000 for AI safety researchers in San Jose, California – 22.5 per cent…",
+   "date_published": "2026-12-12T06:00:13Z",
+   "authors": [
+    {
+     "name": "SCMP Tech"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "research",
+    "safety",
+    "ByteDance"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-c394ab5e",
+    "importance": 18,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "ByteDance"
+    ],
+    "models": [],
+    "topics": [
+     "china",
+     "research",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "6e01d277d565b662",
+   "url": "https://www.donanimhaber.com/openai-yapay-zekanin-su-ve-elektrik-tuketim-rakamlarini-paylasti--214083",
+   "title": "OpenAI, yapay zekânın su ve elektrik tüketimi konusunda kendi verilerini paylaştı",
+   "content_text": "OpenAI, ChatGPT'nin elektrik ve su tüketimine ilişkin verilerini paylaştı. Şirketin açıkladığı rakamlar, bağımsız araştırmalarla karşılaştırıldığında dikkat çekici bir tablo ortaya koyuyor.",
+   "date_published": "2026-12-12T06:00:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-6662f128",
+    "importance": 10,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c362d4de0e3bbb3f",
+   "url": "https://www.techmeme.com/261212/p2#a261212p2",
+   "title": "A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank (Wall Street Journal)",
+   "content_text": "Wall Street Journal : A look at SkyVault, which sources say SoftBank sold over concerns about possible Megaspeed ties; Jensen Huang had talked up the data center startup to SoftBank — Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank's Masayoshi Son…",
+   "date_published": "2026-12-12T05:50:00Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "chips",
+    "NVIDIA"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-2bffd97d",
+    "importance": 27,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "chips"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "10ab0e4e12f3cc1c",
+   "url": "https://arxiv.org/abs/2612.17139",
+   "title": "Validating the Decision Basis of LLM Resume Screeners",
+   "content_text": "Large language models (LLMs) are increasingly used to screen job applicants, raising concerns about their efficacy and fairness. Existing audits of LLM hiring examine decisions: whether outcomes differ across demographic groups, or whether more qualified candidates are…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-fe301e2a",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "12d6fc7b8981cf09",
+   "url": "https://arxiv.org/abs/2612.15908",
+   "title": "Can Weight-Space Programming Misalign LLMs?",
+   "content_text": "Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-fea9b7a8",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "5989cd6d8ae5541f",
+   "url": "https://arxiv.org/abs/2612.15898",
+   "title": "Agentic Skill Attribution via Causal Graph Discovery",
+   "content_text": "As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-d50b1c38",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "5adafa770f5860cb",
+   "url": "https://arxiv.org/abs/2612.16607",
+   "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+   "content_text": "Multi-agent systems built on large language models are increasingly given tasks that require coordination, but coordination becomes collusion when it is secretive, benefits the agents at a third party's expense, and was never intended by the designer; existing evaluations…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-1a5df310",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "660f154e1b3db791",
+   "url": "https://arxiv.org/abs/2612.16560",
+   "title": "Context-Aware Intrinsic Reward for LLM Exploration",
+   "content_text": "Reinforcement Learning (RL) has significantly advanced the capabilities of Large Language Models (LLMs) across a variety of complex tasks. However, RL training for LLMs often suffers from premature convergence to a narrow set of patterns or solutions, which limits the effective…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-09872b8b",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "7d9ea15f77477422",
+   "url": "https://arxiv.org/abs/2612.16786",
+   "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+   "content_text": "Large language models (LLMs) are routinely evaluated for safety and alignment, yet these evaluations may themselves influence the behavior they are intended to measure. Prior work has shown that LLMs can conceal dangerous capabilities during evaluations when explicitly…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-43e8d326",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "83828224f5ffcffc",
+   "url": "https://arxiv.org/abs/2612.16751",
+   "title": "The Knowledge-Context Protocol for Chemistry",
+   "content_text": "Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-447a2a42",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8b483920e32714e7",
+   "url": "https://arxiv.org/abs/2612.15625",
+   "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+   "content_text": "Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-bd5fde1c",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8ee46a5b12b60d7a",
+   "url": "https://arxiv.org/abs/2612.16747",
+   "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+   "content_text": "Reliable social simulation depends on high-fidelity individual behavior models, yet existing approaches represent users with static profiles that cannot capture the temporal evolution of preferences, emotions, and expression styles. This mismatch between static representations…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-ae3974e2",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8fc781fed1fcb7b2",
+   "url": "https://arxiv.org/abs/2612.15841",
+   "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+   "content_text": "Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "chips",
+    "research",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-2808db2e",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "chips",
+     "research",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "969027e3400a1bc3",
+   "url": "https://arxiv.org/abs/2612.16837",
+   "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+   "content_text": "Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-136641c4",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "d6231f7d662b51f7",
+   "url": "https://arxiv.org/abs/2612.17333",
+   "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+   "content_text": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU…",
+   "date_published": "2026-12-12T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "chips",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-2aea349a",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "chips",
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b4ac807f8d771cff",
+   "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "content_text": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "date_published": "2026-12-12T04:30:34Z",
+   "authors": [
+    {
+     "name": "Latent Space"
+    }
+   ],
+   "tags": [
+    "other",
+    "research",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-04ec6149",
+    "importance": 27,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [
+     "GPT-6.3-Astra"
+    ],
+    "topics": [
+     "research",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "d3fb9982de93031d",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
+   "title": "llama.cpp release b13209",
+   "content_text": "opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler …",
+   "date_published": "2026-12-12T03:57:21Z",
+   "authors": [
+    {
+     "name": "llama.cpp releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "Meta"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-cb0090ed",
+    "importance": 17,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Meta"
+    ],
+    "models": [],
+    "topics": [
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "de2110be426e7310",
+   "url": "https://pandaily.com/baai-peking-university-streamdlm-streaming-video-understanding",
+   "title": "BAAI and Peking University Release StreamDLM for Streaming Video Understanding",
+   "content_text": "BAAI and Peking University released StreamDLM, a diffusion-language model for real-time streaming video understanding, with 97.5 ms first-token latency on the 4B version.",
+   "date_published": "2026-12-12T02:04:34Z",
+   "authors": [
+    {
+     "name": "Pandaily"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "tools"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-5c6899aa",
+    "importance": 17,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "6fc44763fc75d0d3",
+   "url": "https://pandaily.com/unitree-robotskills-open-source-robot-skill-library",
+   "title": "Unitree Open-Sources RobotSkills Library for Agent-Driven Robot Tasks",
+   "content_text": "Unitree open-sourced RobotSkills, a skill library that lets AI agents run tasks such as painting, board games and tidying on its robots without data collection or model training.",
+   "date_published": "2026-12-12T02:04:31Z",
+   "authors": [
+    {
+     "name": "Pandaily"
+    }
+   ],
+   "tags": [
+    "tool",
+    "china",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-79e49a48",
+    "importance": 17,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "5355003ce5c8d59d",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "content_text": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+   "date_published": "2026-12-12T01:57:00Z",
+   "authors": [
+    {
+     "name": "Latent Space"
+    }
+   ],
+   "tags": [
+    "other",
+    "open-weights"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-069d8b66",
+    "importance": 17,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "open-weights"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a717e65d4c2ab102",
+   "url": "https://www.techmeme.com/261211/p41#a261211p41",
+   "title": "Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News)",
+   "content_text": "Josh Boswell / CBS News : Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China — Top Commerce Department officials said Nvidia CEO Jensen Huang's clout with President Trump led the agency to…",
+   "date_published": "2026-12-12T01:30:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "policy",
+    "china",
+    "regulation",
+    "NVIDIA"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-a99c2a07",
+    "importance": 34,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "china",
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "476d922c2d3aab77",
+   "url": "https://www.techmeme.com/261211/p40#a261211p40",
+   "title": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)",
+   "content_text": "Emily Forlini / Fortune : OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 — OpenAI will not reveal what its mysterious consumer hardware device is until 2027, rather than provide a first look in 2026 as…",
+   "date_published": "2026-12-12T01:00:52Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "product",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-0d1ddb76",
+    "importance": 26,
+    "breaking": false,
+    "kind": "product",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "f94172acd1ba216d",
+   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+   "content_text": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+   "date_published": "2026-12-12T00:11:21Z",
+   "authors": [
+    {
+     "name": "TechCrunch AI"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-5ce07f72",
+    "importance": 17,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "63fcd562a0dadb2d",
+   "url": "https://www.techmeme.com/261211/p39#a261211p39",
+   "title": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive)",
+   "content_text": "Eric Geller / Cybersecurity Dive : Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response — Many efforts outlined in Trump's directive are already underway and remain mostly…",
+   "date_published": "2026-12-12T00:00:14Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-861035b5",
+    "importance": 26,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8582da8610c6bbb2",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "content_text": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for…",
+   "date_published": "2026-12-11T23:52:35Z",
+   "authors": [
+    {
+     "name": "Simon Willison"
+    }
+   ],
+   "tags": [
+    "other",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-019c8749",
+    "importance": 28,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a87bf08ad8290cdb",
+   "url": "https://www.techmeme.com/261211/p38#a261211p38",
+   "title": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
+   "content_text": "Wall Street Journal : Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% — Executives acknowledge poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate…",
+   "date_published": "2026-12-11T23:48:35Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-3c4dc88a",
+    "importance": 35,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [
+     "GPT-6.2-Astra"
+    ],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "607cc73cbc4db0a6",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/trump-super-zeka-cagina-yonelik-siber-guvenlik-memorandumunu-imzaladi/4156426",
+   "title": "Trump, \"süper zeka\" çağına yönelik siber güvenlik memorandumunu imzaladı",
+   "content_text": "ABD Başkanı Donald Trump, federal kurumların ve kritik altyapının \"süper zeka\" (yapay zeka) teknolojilerinin imkanlarından yararlanılarak siber tehditlere karşı korunmasını öngören ulusal güvenlik memorandumunu imzaladı.",
+   "date_published": "2026-12-11T23:37:30Z",
+   "authors": [
+    {
+     "name": "Anadolu Ajansi Bilim-Teknoloji"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "safety"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-0560f622",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "894290e0b7f97b71",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "content_text": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with…",
+   "date_published": "2026-12-11T23:13:05Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "other",
+    "Google"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-9666c3c1",
+    "importance": 17,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Google"
+    ],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "65d9fa73708de2a0",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "title": "GPT-6.3 Astra",
+   "content_text": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per…",
+   "date_published": "2026-12-11T22:30:41Z",
+   "authors": [
+    {
+     "name": "Simon Willison"
+    }
+   ],
+   "tags": [
+    "other",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-bea27717",
+    "importance": 37,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [
+     "GPT-6.3-Astra"
+    ],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "524865af4a4c7591",
+   "url": "https://shiftdelete.net/openai-gpt-6-3-astra-tanitildi",
+   "title": "OpenAI, GPT-6.3 Astra modelini tanıttı",
+   "content_text": "OpenAI'ın yeni amiral gemisi GPT-6.3 Astra, ChatGPT, Codex ve API'de kullanıma açılıyor. Model sesi ve videoyu doğrudan anlıyor, saatlerce çalışabilen persistent mode ile geliyor.",
+   "date_published": "2026-12-11T21:42:38Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-a0d96515",
+    "importance": 18,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [
+     "GPT-6.3-Astra"
+    ],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a7daf45f238c58ea",
+   "url": "https://www.donanimhaber.com/nvidia-artik-ai-ciplerinin-kullanimini-uctan-uca-takip-edecek--214091",
+   "title": "Nvidia, artık AI çiplerinin kullanımını uçtan uca takip edecek",
+   "content_text": "Nvidia, yapay zeka çiplerinin Çin'e kaçırılmasını önlemek için yeni bir takip sistemi kuruyor. Şirket, sattığı sistemlerin mülkiyetini elinde tutarak kullanımını ve son kullanıcılarını denetleyecek.",
+   "date_published": "2026-12-11T21:30:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "chips",
+    "NVIDIA"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-7c01f275",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "chips"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "3e6302f57c083270",
+   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+   "content_text": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+   "date_published": "2026-12-11T20:57:05Z",
+   "authors": [
+    {
+     "name": "TechCrunch AI"
+    }
+   ],
+   "tags": [
+    "other",
+    "chips"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-271b243e",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "chips"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "0ea60b5f69a9a2f0",
+   "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+   "title": "New model on Hugging Face: nvidia/EgoHand-v2-EA",
+   "content_text": "2 likes · 0 downloads",
+   "date_published": "2026-12-11T20:41:39Z",
+   "authors": [
+    {
+     "name": "Hugging Face: NVIDIA models"
+    }
+   ],
+   "tags": [
+    "model-release",
+    "llm",
+    "open-weights",
+    "Hugging Face",
+    "NVIDIA"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e4688bf5",
+    "importance": 39,
+    "breaking": false,
+    "kind": "model-release",
+    "companies": [
+     "Hugging Face",
+     "NVIDIA"
+    ],
+    "models": [
+     "EgoHand-v2-EA"
+    ],
+    "topics": [
+     "llm",
+     "open-weights"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ba974f3525156253",
+   "url": "https://www.donanimhaber.com/anthropic-ten-yapay-zeka-alarmi-felaket-riski-artik-belirsiz--214090",
+   "title": "Anthropic'ten yapay zeka alarmı: Felaket riski artık belirsiz",
+   "content_text": "Anthropic, yapay zekanın kendi kendini geliştirmesinden kaynaklanabilecek felaket riskini artık belirsiz olarak sınıflandırırken CEO Amodei ise teknoloji liderlerini eleştirdi.",
+   "date_published": "2026-12-11T20:10:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-3ee5f7d2",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "53ea7966c36b1dd8",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+   "title": "Claude Code v2.1.346",
+   "content_text": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with…",
+   "date_published": "2026-12-11T19:54:56Z",
+   "authors": [
+    {
+     "name": "Claude Code releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "tools",
+    "open-weights",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-6d70278b",
+    "importance": 16,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "tools",
+     "open-weights"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "0974b9705a7e3ef9",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodeiye-gore-yapay-zekanin-tehditlerine-dair-endiseler-gercege-donusuyor/4156260",
+   "title": "Anthropic CEO'su Amodei'ye göre yapay zekanın tehditlerine dair endişeler gerçeğe dönüşüyor",
+   "content_text": "Anthropic'in üst yöneticisi (CEO) Dario Amodei, yaklaşık 10 yıl önce yapay zeka teknolojisine dair duyduğu endişelerin artık somutlaşmaya başladığını bildirdi.",
+   "date_published": "2026-12-11T19:45:13Z",
+   "authors": [
+    {
+     "name": "Anadolu Ajansi Bilim-Teknoloji"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-8c247107",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "5500ca9b28f65598",
+   "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+   "title": "Midjourney is back with a major V9 update to its AI image generator",
+   "content_text": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web…",
+   "date_published": "2026-12-11T19:43:33Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-8edff4ca",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "891a234f842e927b",
+   "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+   "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+   "content_text": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power…",
+   "date_published": "2026-12-11T19:28:21Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e48fe527",
+    "importance": 16,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ad42b4393b947534",
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
+   "title": "New model on Hugging Face: nvidia/NV-KERMT-70M-v2-1",
+   "content_text": "graph-ml · 1 likes · 0 downloads",
+   "date_published": "2026-12-11T19:13:44Z",
+   "authors": [
+    {
+     "name": "Hugging Face: NVIDIA models"
+    }
+   ],
+   "tags": [
+    "model-release",
+    "llm",
+    "open-weights",
+    "Hugging Face",
+    "NVIDIA"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-74462fd0",
+    "importance": 39,
+    "breaking": false,
+    "kind": "model-release",
+    "companies": [
+     "Hugging Face",
+     "NVIDIA"
+    ],
+    "models": [
+     "NV-KERMT-70M-v2-1"
+    ],
+    "topics": [
+     "llm",
+     "open-weights"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b38dd6483ed8f93e",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "content_text": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can…",
+   "date_published": "2026-12-11T19:00:00Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "model-release",
+    "llm",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-0e68be70",
+    "importance": 49,
+    "breaking": false,
+    "kind": "model-release",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [
+     "GPT-6.3-Astra"
+    ],
+    "topics": [
+     "llm"
+    ],
+    "alsoIn": [
+     {
+      "source": "The Decoder",
+      "sourceId": "the-decoder",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "publishedAt": "2026-12-11T20:45:53Z"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a0beaac744c1327e",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "title": "GPT-6.3 Astra",
+   "content_text": "1375 points · 762 comments on Hacker News",
+   "date_published": "2026-12-11T18:57:48Z",
+   "authors": [
+    {
+     "name": "Hacker News: OpenAI (50+ points)"
+    }
+   ],
+   "tags": [
+    "other",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-f0bb287a",
+    "importance": 48,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [
+     "GPT-6.3-Astra"
+    ],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "1b10d6a7f715d125",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "title": "Why dim software factories are the way forward",
+   "content_text": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s…",
+   "date_published": "2026-12-11T18:23:07Z",
+   "authors": [
+    {
+     "name": "MIT Technology Review AI"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-b213291f",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ab338dccaee20eb2",
+   "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+   "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+   "content_text": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every…",
+   "date_published": "2026-12-11T17:47:29Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "product",
+    "china",
+    "Alibaba"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-61cea88b",
+    "importance": 16,
+    "breaking": false,
+    "kind": "product",
+    "companies": [
+     "Alibaba"
+    ],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "d9d5893d7cc0a8b1",
+   "url": "https://shiftdelete.net/galaxy-s27-gen-video-yapay-zeka-ucretli-one-ui-9-5",
+   "title": "Galaxy S27'nin yeni AI özelliği ücretli olabilir",
+   "content_text": "Samsung, One UI 9.5 ile Galeri'ye fotoğrafları kısa videolara dönüştüren Gen Video aracını hazırlıyor. Galaxy S27 ile gelmesi beklenen özellik, ücretli kredilere bağlanabilir.",
+   "date_published": "2026-12-11T17:21:35Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-e2c15f55",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "33cb3a08de18d79d",
+   "url": "https://arxiv.org/abs/2509.24372",
+   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+   "content_text": "202 points · 39 comments on Hacker News",
+   "date_published": "2026-12-11T17:12:56Z",
+   "authors": [
+    {
+     "name": "Hacker News: LLM (50+ points)"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-bb79c977",
+    "importance": 29,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "6bfe8dfb4e397151",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "title": "10 years: From a landmark paper to one million AI eye screenings",
+   "content_text": "Health & Bioscience",
+   "date_published": "2026-12-11T17:00:02Z",
+   "authors": [
+    {
+     "name": "Google Research"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "Google"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-d63c65e7",
+    "importance": 16,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [
+     "Google"
+    ],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b7e864da934bfd7d",
+   "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+   "title": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
+   "content_text": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't…",
+   "date_published": "2026-12-11T16:19:10Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "other",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-a0bb2421",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "5263ad0c38bb6263",
+   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+   "content_text": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+   "date_published": "2026-12-11T16:10:27Z",
+   "authors": [
+    {
+     "name": "TechCrunch AI"
+    }
+   ],
+   "tags": [
+    "funding",
+    "chips",
+    "funding"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-c841e068",
+    "importance": 16,
+    "breaking": false,
+    "kind": "funding",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "chips",
+     "funding"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "fd1350157aecac81",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "content_text": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "date_published": "2026-12-11T16:05:06Z",
+   "authors": [
+    {
+     "name": "TechCrunch AI"
+    }
+   ],
+   "tags": [
+    "other",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-c8dcaaf0",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "06709e64f54628ce",
+   "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+   "title": "Jensen Huang had another bad day in Congress",
+   "content_text": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+   "date_published": "2026-12-11T15:59:27Z",
+   "authors": [
+    {
+     "name": "TechCrunch AI"
+    }
+   ],
+   "tags": [
+    "policy",
+    "regulation"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-be8286d0",
+    "importance": 16,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "5758a8c4ecfd623e",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+   "title": "Ollama v0.40.22",
+   "content_text": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of…",
+   "date_published": "2026-12-11T15:53:01Z",
+   "authors": [
+    {
+     "name": "Ollama releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "Ollama"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e896b239",
+    "importance": 16,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Ollama"
+    ],
+    "models": [],
+    "topics": [
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "d4124553ab7690c4",
+   "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+   "title": "Transformers Patch release v5.27.1",
+   "content_text": "Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization ( #51740 ) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named…",
+   "date_published": "2026-12-11T15:39:17Z",
+   "authors": [
+    {
+     "name": "Transformers releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "tools",
+    "open-weights",
+    "Hugging Face"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-adac8cdf",
+    "importance": 9,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Hugging Face"
+    ],
+    "models": [],
+    "topics": [
+     "tools",
+     "open-weights"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c2c633d34b5214f1",
+   "url": "https://www.techmeme.com/261211/p12#a261211p12",
+   "title": "Anthropic's Risk Report update: misalignment risk is still \"low\" but has risen as its more capable \"Model 7\" is harder to assess, AI R&D risk is now \"uncertain\" (Anthropic)",
+   "content_text": "Anthropic : Anthropic's Risk Report update: misalignment risk is still “low” but has risen as its more capable “Model 7” is harder to assess, AI R&D risk is now “uncertain” — In August 2026, we published our most recent Risk Report, a regular assessment of the level …",
+   "date_published": "2026-12-11T15:30:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "safety",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e4815034",
+    "importance": 24,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "0753ad113a83b024",
+   "url": "https://www.donanimhaber.com/apple-dan-once-davrandi-google-in-ai-gozlukleri-iphone-a-geldi--214075",
+   "title": "Apple'dan önce davrandı: Google'ın yapay zekâ gözlükleri iPhone'lara geldi",
+   "content_text": "Google'ın Gemini destekli akıllı gözlükleri ABD ve Güney Kore’de satışa sunuldu. iPhone desteğiyle gelen modeller, Apple’ın ilk akıllı gözlüklerinden önce pazara giriyor.",
+   "date_published": "2026-12-11T15:06:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Apple",
+    "Google"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-845375be",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Apple",
+     "Google"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "9cbc67b1f510a521",
+   "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+   "title": "The minimalist phones are starting to figure it out",
+   "content_text": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light…",
+   "date_published": "2026-12-11T15:00:00Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-590607c3",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "dd771960aa9cfc89",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "title": "Easing power grid congestion",
+   "content_text": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "date_published": "2026-12-11T14:59:34Z",
+   "authors": [
+    {
+     "name": "Google DeepMind"
+    }
+   ],
+   "tags": [
+    "product",
+    "tools",
+    "Google DeepMind"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-dd569b68",
+    "importance": 26,
+    "breaking": false,
+    "kind": "product",
+    "companies": [
+     "Google DeepMind"
+    ],
+    "models": [],
+    "topics": [
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "992686ace016415b",
+   "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+   "title": "Advice for new people in ML",
+   "content_text": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+   "date_published": "2026-12-11T14:29:50Z",
+   "authors": [
+    {
+     "name": "Interconnects"
+    }
+   ],
+   "tags": [
+    "other",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-de0ee9f5",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "37a7e35a182872e0",
+   "url": "https://www.teknoblog.com/unreal-engine-5-9-cikti-claude-code-ve-webgpu-destegi/",
+   "title": "Unreal Engine 5.9, Claude Code desteği ve tarayıcıda oyun çalıştırma özelliğiyle yayınlandı",
+   "content_text": "Epic Games, Claude Code ve OpenAI Codex gibi kodlama asistanlarını doğrudan editör içine taşıyan ve WebGPU üzerinden tarayıcıda oyun çalıştırma imkânı sunan Unreal Engine 5.9 sürümünü yayınladı. Unreal Engine 5.9, Claude Code desteği ve tarayıcıda oyun çalıştırma özelliğiyle…",
+   "date_published": "2026-12-11T14:24:00Z",
+   "authors": [
+    {
+     "name": "Teknoblog"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-f60bb6c8",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "f69a250a28a6c82b",
+   "url": "https://shiftdelete.net/microsoft-ignite-2026-duyurulari",
+   "title": "Microsoft Ignite 2026 duyuruları belli oldu",
+   "content_text": "Microsoft, Ignite 2026'da Copilot, Microsoft IQ, Agent 365 ve Perception'ı tanıttı. Şirket yeni kodlama modellerini ve Maia 300 çipini de duyurdu.",
+   "date_published": "2026-12-11T14:20:21Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "chips",
+    "turkey",
+    "tools",
+    "agents",
+    "Microsoft"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-1fb9af9e",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Microsoft"
+    ],
+    "models": [],
+    "topics": [
+     "chips",
+     "turkey",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "d3342e4aefeb52e6",
+   "url": "https://www.qbitai.com/2026/12/516661.html",
+   "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+   "content_text": "两款语音模型，一并放送",
+   "date_published": "2026-12-11T14:12:47Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-6bc205e0",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "99beb8806a187b5c",
+   "url": "https://www.donanimhaber.com/dijital-dunya-yikiliyor-adeta-hackpocalypse-yasaniyor--214077",
+   "title": "Dijital dünya yıkılıyor: Adeta “hackpocalypse” yaşanıyor",
+   "content_text": "Yapay zeka destekli siber saldırılar dünya genelinde hız kazanırken bankalar, havalimanları, marketler ve kamu kurumları peş peşe hedef alınıyor. Dijital dünya yeni güvenlik kriziyle karşı karşıya.",
+   "date_published": "2026-12-11T14:01:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "safety"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-c557b61b",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "44980d9cf0b0389c",
+   "url": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
+   "title": "Anthropic, yapay zeka risk değerlendirmesini güncelledi: Yeni modelin eğitimi ertelendi",
+   "content_text": "Anthropic, ağustos ayında yayınladığı risk değerlendirme raporuna ilişkin iki yeni güncelleme paylaştı. Şirket, yapay zeka modellerinin artan yetenekleri ve güvenlik endişeleri doğrultusunda, modeller...",
+   "date_published": "2026-12-11T14:00:00Z",
+   "authors": [
+    {
+     "name": "Webrazzi Yapay Zeka"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "safety",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-557fd097",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8f079a1364aebfd1",
+   "url": "https://www.qbitai.com/2026/12/516571.html",
+   "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+   "content_text": "SenseNova Realita",
+   "date_published": "2026-12-11T13:53:48Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-7c468aed",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e932d14ab34cff65",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-yapay-zeka-riskini-dusuk-tutmasina-ragmen-agustostan-bu-yana-arttigini-acikladi/4155894",
+   "title": "Anthropic, yapay zeka riskini \"düşük\" tutmasına rağmen ağustostan bu yana arttığını açıkladı",
+   "content_text": "ABD'li yapay zeka şirketi Anthropic, yapay zeka uyumsuzluğundan kaynaklanan felaket riskinin halen \"düşük\" seviyede olduğunu ancak ağustostan bu yana arttığını bildirdi.",
+   "date_published": "2026-12-11T13:37:41Z",
+   "authors": [
+    {
+     "name": "Anadolu Ajansi Bilim-Teknoloji"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-3b4afab8",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b70ebdc5f6a96e40",
+   "url": "https://www.webtekno.com/anthropic-tahmin-bilimsel-kesifler-h230512.html",
+   "title": "Anthropic'ten Çarpıcı Tahmin: ''Bilimsel Keşiflerin Neredeyse Tamamında Yapay Zekâ Olacak''",
+   "content_text": "Anthropic’in baş bilim insanı Jared Kaplan, yapay zekânın gelecekte bilimsel araştırmaların önemli bir parçası haline geleceğini düşünüyor. Kaplan’a göre önemli bilimsel keşiflerin neredeyse tamamında yapay zekânın rolü olacak.",
+   "date_published": "2026-12-11T13:22:18Z",
+   "authors": [
+    {
+     "name": "Webtekno"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-906cbd83",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "47d78c2d49a8eb90",
+   "url": "https://webrazzi.com/2026/12/11/rogo-3-75-milyar-dolar-degerleme-uzerinden-400-milyon-dolar-yatirim-aldi/",
+   "title": "Rogo, 3,75 milyar dolar değerleme üzerinden 400 milyon dolar yatırım aldı",
+   "content_text": "Yapay zeka destekli fintech şirketi Rogo, 400 milyon dolar yatırım aldı. Şirketin 400 milyon dolarlık E serisi yatırım turuna Bessemer Venture Partners ve General Catalyst ortaklaşa liderlik etti. ABD...",
+   "date_published": "2026-12-11T13:00:00Z",
+   "authors": [
+    {
+     "name": "Webrazzi Yapay Zeka"
+    }
+   ],
+   "tags": [
+    "funding",
+    "turkey",
+    "funding"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-50a4ff39",
+    "importance": 15,
+    "breaking": false,
+    "kind": "funding",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey",
+     "funding"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "88eea01b3ed7a72b",
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "content_text": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their…",
+   "date_published": "2026-12-11T13:00:00Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "policy",
+    "regulation"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e3b896a7",
+    "importance": 15,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "acba67fb59832746",
+   "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+   "title": "Meta’s Muse Charm is a little too cute",
+   "content_text": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+   "date_published": "2026-12-11T13:00:00Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "other",
+    "Meta"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-d21c42fd",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Meta"
+    ],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "438a6d9ba7604015",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/oecd-yapay-zeka-yaygin-kullaniliyor-ancak-is-amacli-kullanim-sinirli/4155761",
+   "title": "OECD: Yapay zeka yaygın kullanılıyor ancak iş amaçlı kullanım sınırlı",
+   "content_text": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) dünyada üretken yapay zeka kullanımının yaygın olduğunu ancak iş yerlerinde yapay zekayı benimseme düzeyinin daha düşük seyrettiğini ve kullanımının henüz \"yüzeysel bir nitelik taşıdığını\" tespit etti.",
+   "date_published": "2026-12-11T12:33:00Z",
+   "authors": [
+    {
+     "name": "Anadolu Ajansi Bilim-Teknoloji"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-5b9e13b9",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8807c7cf07468ba2",
+   "url": "https://www.scmp.com/tech/policy/article/3377739/us-know-your-customer-proposal-open-models-spurs-backlash-chinas-ai-sector",
+   "title": "US ‘know your customer’ proposal for open models spurs backlash from China’s AI sector",
+   "content_text": "Leading figures in China’s artificial intelligence industry have spoken out against proposed US restrictions that would require real-name “know your customer” (KYC) verification for users downloading and accessing Chinese open-weight AI models in the United States. Ryan Lee…",
+   "date_published": "2026-12-11T12:30:11Z",
+   "authors": [
+    {
+     "name": "SCMP Tech"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "open-weights"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-9c6d38b3",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "open-weights"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "716e5c513e038ca6",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "content_text": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic…",
+   "date_published": "2026-12-11T12:29:30Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "other",
+    "safety",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-af91b1b2",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c1f06581091989c2",
+   "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "content_text": "1957 points · 945 comments on Hacker News",
+   "date_published": "2026-12-11T12:28:05Z",
+   "authors": [
+    {
+     "name": "Hacker News: LLM (50+ points)"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-42f01f72",
+    "importance": 37,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "bc206a06ed83ec5a",
+   "url": "https://www.donanimhaber.com/xiaomi-ai-glasses-pro-akilli-gozluk-fiyati-aciklandi--214060",
+   "title": "Xiaomi'den 4K video kaydı ve göz takibi yapabilen akıllı gözlük",
+   "content_text": "Xiaomi, yeni akıllı gözlüğü Xiaomi AI Glasses Pro'yu resmî olarak tanıttı. 4K video kayıt özelliği, akıllı göz takibi, 16 saat pil ömrüyle Ray-Ban Meta AI Glasses serisiyle rekabet edecek.",
+   "date_published": "2026-12-11T12:15:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "policy",
+    "turkey",
+    "regulation",
+    "Meta"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-3c345c82",
+    "importance": 9,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [
+     "Meta"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "faf2c233f83e17ce",
+   "url": "https://webrazzi.com/2026/12/11/chrome-daki-gemini-kaydedilen-yapay-zeka-becerilerini-otomatik-olarak-kullanabilecek/",
+   "title": "Chrome'daki Gemini, kaydedilen yapay zeka becerilerini otomatik olarak kullanabilecek",
+   "content_text": "Google, Chrome'a entegre ettiği yapay zeka asistanı Gemini'ın Skills (beceriler) özelliğini üç yeni güncellemeyle geliştirdiğini duyurdu. Kullanıcılar artık kaydettikleri yapay zeka becerilerine refer...",
+   "date_published": "2026-12-11T12:00:00Z",
+   "authors": [
+    {
+     "name": "Webrazzi Yapay Zeka"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Google"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-5020628c",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Google"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "9dbc55f7a0c97d15",
+   "url": "https://shiftdelete.net/gezgin-1-uydusu-hayalet-gemi-tespit-askeri-kullanim",
+   "title": "GEZGİN-1 uydusu hayalet gemileri tespit edecek",
+   "content_text": "TÜBİTAK UZAY'ın yerli mikro uydusu GEZGİN-1, gemileri kamerası ve yapay zeka ile tespit edecek. Sivil amaçlı yürütülen projenin ileride askeri kullanımı da olacak.",
+   "date_published": "2026-12-11T11:46:46Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-056dde6b",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8a3cb1530b6c1b5b",
+   "url": "https://www.techmeme.com/261211/p7#a261211p7",
+   "title": "Australia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond (Laura Chung/New York Times)",
+   "content_text": "Laura Chung / New York Times : Australia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond — Prime Minister Anthony Albanese said he would raise concerns with artificial…",
+   "date_published": "2026-12-11T11:45:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-46a35334",
+    "importance": 24,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "292431b55265a618",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190",
+   "title": "llama.cpp release b13190: release : remove macos-cpu x64 job (#34402)",
+   "content_text": "The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)",
+   "date_published": "2026-12-11T11:33:09Z",
+   "authors": [
+    {
+     "name": "llama.cpp releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "Meta"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-5709ff2d",
+    "importance": 36,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Meta"
+    ],
+    "models": [
+     "Qwen 4",
+     "Qwen4 35B"
+    ],
+    "topics": [
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "0e6100150f75a65e",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+   "title": "OpenAI sets up first mainland China subsidiary, focused on hardware and supply chains",
+   "content_text": "OpenAI has established its first subsidiary in mainland China, with a focus on supply chain management and hardware-related operations. The move marks a significant development for the American AI giant, which does not officially offer its services in mainland China. The…",
+   "date_published": "2026-12-11T11:30:09Z",
+   "authors": [
+    {
+     "name": "SCMP Tech"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-8db08ecf",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "d2d25c0ba220ab1c",
+   "url": "https://www.techmeme.com/261211/p6#a261211p6",
+   "title": "Sources: Salesforce is in talks to acquire NYC-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B to $1.7B (Meir Orbach/CTech)",
+   "content_text": "Meir Orbach / CTech : Sources: Salesforce is in talks to acquire NYC-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B to $1.7B — The company, founded by Unit 8200 veterans, develops technology for securing enterprise AI…",
+   "date_published": "2026-12-11T11:25:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-c29d9ef6",
+    "importance": 30,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "7bbe37ec7d099ec7",
+   "url": "https://egirisim.com/2026/12/11/tubitak-bilgemin-gelistirdigi-turkce-buyuk-dil-modeli-ailesi-bilge/",
+   "title": "TÜBİTAK BİLGEM’in geliştirdiği Türkçe büyük dil modeli ailesi: Bilge",
+   "content_text": "TÜBİTAK BİLGEM tarafından geliştirilen Bilge, Türkçenin dil yapısını ve kültürel bağlamını merkeze alan büyük dil modeli ailesi olarak konumlanıyor. Bilge, son kullanıcıya yönelik bir yapay zeka uygulamasından ziyade girişimlerin, şirketlerin ve yazılım geliştiricilerin kendi…",
+   "date_published": "2026-12-11T11:13:52Z",
+   "authors": [
+    {
+     "name": "Egirisim"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-ad674e3a",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e4330ac52ef7cac9",
+   "url": "https://www.techmeme.com/261211/p4#a261211p4",
+   "title": "OpenAI establishes Aolian, a supply chain management company in Shanghai and its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters)",
+   "content_text": "Eduardo Baptista / Reuters : OpenAI establishes Aolian, a supply chain management company in Shanghai and its first subsidiary in mainland China, as it expands into consumer electronics — ChatGPT maker OpenAI has established its first subsidiary in mainland China, as it expands…",
+   "date_published": "2026-12-11T11:05:28Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-57ab8c1f",
+    "importance": 24,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "china",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c8c8d13d5d0d8850",
+   "url": "https://webrazzi.com/2026/12/11/runlayer-850-milyon-dolar-degerleme-uzerinden-90-milyon-dolar-yatirim-aldi/",
+   "title": "Runlayer, 850 milyon dolar değerleme üzerinden 90 milyon dolar yatırım aldı",
+   "content_text": "Kurumsal yapay zeka güvenliği şirketi Runlayer, 90 milyon dolar yatırım aldı. Şirketin 90 milyon dolarlık B serisi yatırım turuna Iconiq liderlik etti. ABD merkezli Runlayer'ın yatırım turunda Headlin...",
+   "date_published": "2026-12-11T11:00:00Z",
+   "authors": [
+    {
+     "name": "Webrazzi Yapay Zeka"
+    }
+   ],
+   "tags": [
+    "funding",
+    "turkey",
+    "funding"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-0d45e87b",
+    "importance": 15,
+    "breaking": false,
+    "kind": "funding",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey",
+     "funding"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "03e9467ad14040cd",
+   "url": "https://www.qbitai.com/2026/12/516558.html",
+   "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+   "content_text": "“部分前沿研究能力超出预期”",
+   "date_published": "2026-12-11T10:59:39Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-c6abeb28",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "07d3384053e968de",
+   "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+   "title": "MHRA seeks views on software and AI medical devices improvements",
+   "content_text": "Draft guidance on Predetermined Change Control Plans marks first commitment delivered following Government’s response to National Commission's recommendations.",
+   "date_published": "2026-12-11T10:01:47Z",
+   "authors": [
+    {
+     "name": "UK Government: AI news"
+    }
+   ],
+   "tags": [
+    "policy",
+    "regulation"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-341c47f0",
+    "importance": 8,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "aea6fa244b9fbb5f",
+   "url": "https://webrazzi.com/2026/12/11/grok-bot-apple-watch-a-geldi/",
+   "title": "Grok Bot, Apple Watch'a geldi",
+   "content_text": "Grok Bot, dün aldığı güncellemeyle Apple Watch’a geldi. Saatten sesli konuşma başlatılabiliyor, yanıtlar ise ekranda yazılı metin olarak görünüyor. Kullanıcılar mikrofonu sessize alabiliyor veya görüş...",
+   "date_published": "2026-12-11T10:00:00Z",
+   "authors": [
+    {
+     "name": "Webrazzi Yapay Zeka"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Apple",
+    "xAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-a7ff76ea",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Apple",
+     "xAI"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b267c33f800bdf30",
+   "url": "https://shiftdelete.net/chatgpt-su-tuketimi-belli-oldu",
+   "title": "ChatGPT su tüketimi belli oldu",
+   "content_text": "ChatGPT su tüketimi gerçek veri merkezi kayıtlarıyla hesaplandı. Tipik bir istem ile ağır kodlama işleri arasındaki su ve elektrik farkı oldukça büyük.",
+   "date_published": "2026-12-11T09:49:30Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-4f9ae618",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "7296af137e54cdaa",
+   "url": "https://webrazzi.com/2026/12/11/tubitakin-gelistirdigi-turkce-buyuk-dil-modeli-ailesi-bilge-kullanima-sunuldu/",
+   "title": "TÜBİTAK'ın geliştirdiği Türkçe büyük dil modeli ailesi BİLGE kullanıma sunuldu",
+   "content_text": "TÜBİTAK Bilişim ve Bilgi Güvenliği İleri Teknolojiler Araştırma Merkezi (BİLGEM) tarafından geliştirilen Türkçe büyük dil modeli ailesi BİLGE, bugün kullanıma sunuldu. Türkçenin dil yapısını ve kültür...",
+   "date_published": "2026-12-11T09:44:53Z",
+   "authors": [
+    {
+     "name": "Webrazzi Yapay Zeka"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-6c8f589f",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "409e038ebcb5a9c8",
+   "url": "https://egirisim.com/2026/12/11/maxxen-2027-yapay-zeka-destekli-batarya-teknolojileri/",
+   "title": "Maxxen, 2027’de yapay zeka destekli batarya teknolojilerine odaklanacak",
+   "content_text": "Sanayi ve Teknoloji Bakanlığı onaylı Ar-Ge Merkezi statüsü kazanan Maxxen, enerji depolama sistemlerinde kritik donanım ve yazılımları kendi bünyesinde geliştirmeyi hedefliyor.",
+   "date_published": "2026-12-11T09:31:24Z",
+   "authors": [
+    {
+     "name": "Egirisim"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-ba64b514",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "cdd388b465a4447c",
+   "url": "https://shiftdelete.net/unreal-engine-5-9-yayinlandi",
+   "title": "Unreal Engine 5.9 yayınlandı",
+   "content_text": "Unreal Engine 5.9 yayınlandı. Yeni sürüm projeleri kurulumsuz olarak tarayıcıda çalıştırıyor, editöre Claude Code ve Codex gibi yapay zeka ajanlarını getiriyor.",
+   "date_published": "2026-12-11T09:17:10Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "Anthropic",
+    "OpenAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-2b5ee22d",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic",
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "eaa1006707e6721a",
+   "url": "https://shiftdelete.net/tubitak-bilge-kullanima-sunuldu-nasil-indirilir",
+   "title": "TÜBİTAK BİLGE yapay zeka kullanıma sunuldu: nasıl indirilir?",
+   "content_text": "TÜBİTAK BİLGEM'in Türkçe büyük dil modeli ailesi BİLGE kullanıma sunuldu. Modeller ücretsiz indirilip kendi donanımınızda çalıştırılabiliyor.",
+   "date_published": "2026-12-11T09:07:18Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-7c99e3ae",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "560b7169823c5137",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "content_text": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But…",
+   "date_published": "2026-12-11T09:07:13Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-a8dd6730",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  }
+ ]
+}
