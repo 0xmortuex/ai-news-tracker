@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI News Tracker: top stories</title>
+  <link>https://0xmortuex.github.io/ai-news-tracker/</link>
+  <description>The highest-scoring AI stories of the last 3 days, one entry per story. Title, link and a short excerpt only.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 19 Dec 2026 11:14:24 GMT</lastBuildDate>
+  <generator>ai-news-tracker/stories-1</generator>
+  <atom:link href="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Google launches Gemini Helium, a fast new AI model for everyday work and AI agents</title>
+    <link>https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-88c976c2</guid>
+    <pubDate>Fri, 18 Dec 2026 18:34:29 GMT</pubDate>
+    <description>The Decoder. Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>pricing</category>
+    <category>Google</category>
+    <category>Claude Opus 5.5</category>
+  </item>
+  <item>
+    <title>OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)</title>
+    <link>https://www.techmeme.com/261218/p19#a261218p19</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9e3cdb4a</guid>
+    <pubDate>Fri, 18 Dec 2026 16:22:30 GMT</pubDate>
+    <description>2 sources: Techmeme, The Decoder. OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We&apos;re introducing GPT-Live-1.2, our smartest …</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>OpenAI</category>
+    <category>GPT Live 1.2</category>
+    <category>ChatGPT</category>
+  </item>
+  <item>
+    <title>Ollama v0.40.25</title>
+    <link>https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-58246dce</guid>
+    <pubDate>Sat, 19 Dec 2026 09:09:59 GMT</pubDate>
+    <description>Ollama releases. What&apos;s Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Mistral</category>
+    <category>Ollama</category>
+    <category>Mistral 5</category>
+  </item>
+  <item>
+    <title>DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper</title>
+    <link>https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-dd8fe717</guid>
+    <pubDate>Sat, 19 Dec 2026 02:06:12 GMT</pubDate>
+    <description>Pandaily. DeepSeek open-sourced 3FS vnext with erasure coding and a chunk-API KVCache client, detailing 1 EiB total storage and 100T+ daily tokens in a 15-page paper.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>release</category>
+    <category>research</category>
+    <category>DeepSeek</category>
+    <category>DeepSeek Open</category>
+  </item>
+  <item>
+    <title>An air traffic controller turned whistleblower tells Congress that the FAA&apos;s rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)</title>
+    <link>https://www.techmeme.com/261218/p31#a261218p31</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-d42b9abe</guid>
+    <pubDate>Fri, 18 Dec 2026 20:00:49 GMT</pubDate>
+    <description>Techmeme. Allyson Versprille / Bloomberg : An air traffic controller turned whistleblower tells Congress that the FAA&apos;s rollout of an AI tool is confusing controllers and putting flight safety at risk — The Federal Aviation Administration&apos;s rapid rollout of a new artificial intelligence…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Google Deepmind safety researcher steps down, warns we could lose control of AI</title>
+    <link>https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-f7b298a3</guid>
+    <pubDate>Sat, 19 Dec 2026 11:09:35 GMT</pubDate>
+    <description>The Decoder. Neel Nanda, head of Google Deepmind&apos;s interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He&apos;s…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>Google</category>
+    <category>Google DeepMind</category>
+  </item>
+  <item>
+    <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+    <link>https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-e47f73f1</guid>
+    <pubDate>Fri, 18 Dec 2026 20:48:26 GMT</pubDate>
+    <description>TechCrunch AI. Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+    <category>Anthropic</category>
+  </item>
+  <item>
+    <title>Claude Code v2.1.353</title>
+    <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.353</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-35a6cdd1</guid>
+    <pubDate>Fri, 18 Dec 2026 20:34:55 GMT</pubDate>
+    <description>Claude Code releases. What&apos;s changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Anthropic</category>
+    <category>Claude Code</category>
+    <category>Model Context Protocol</category>
+  </item>
+  <item>
+    <title>New model on Hugging Face: facebook/gslm2-6.5b</title>
+    <link>https://huggingface.co/facebook/gslm2-6.5b</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-ae47473b</guid>
+    <pubDate>Fri, 18 Dec 2026 17:29:48 GMT</pubDate>
+    <description>Hugging Face: Meta (facebook) models. 2 likes · 0 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Hugging Face</category>
+    <category>Meta</category>
+    <category>gslm2-6.5b</category>
+  </item>
+  <item>
+    <title>New model on Hugging Face: facebook/gslm2-1.2b</title>
+    <link>https://huggingface.co/facebook/gslm2-1.2b</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-cd8c7a69</guid>
+    <pubDate>Fri, 18 Dec 2026 17:29:31 GMT</pubDate>
+    <description>Hugging Face: Meta (facebook) models. 0 likes · 0 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Hugging Face</category>
+    <category>Meta</category>
+    <category>gslm2-1.2b</category>
+  </item>
+  <item>
+    <title>New model on Hugging Face: facebook/gslm2-300m</title>
+    <link>https://huggingface.co/facebook/gslm2-300m</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-15150312</guid>
+    <pubDate>Fri, 18 Dec 2026 17:29:21 GMT</pubDate>
+    <description>Hugging Face: Meta (facebook) models. 0 likes · 0 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Hugging Face</category>
+    <category>Meta</category>
+    <category>gslm2-300m</category>
+  </item>
+  <item>
+    <title>New model on Hugging Face: facebook/gslm2-90m</title>
+    <link>https://huggingface.co/facebook/gslm2-90m</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-abf536c8</guid>
+    <pubDate>Fri, 18 Dec 2026 17:24:23 GMT</pubDate>
+    <description>Hugging Face: Meta (facebook) models. 3 likes · 0 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Hugging Face</category>
+    <category>Meta</category>
+    <category>gslm2-90m</category>
+  </item>
+  <item>
+    <title>New model on Hugging Face: facebook/spidr-2.0</title>
+    <link>https://huggingface.co/facebook/spidr-2.0</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-439716f9</guid>
+    <pubDate>Fri, 18 Dec 2026 17:23:39 GMT</pubDate>
+    <description>Hugging Face: Meta (facebook) models. 1 likes · 0 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Hugging Face</category>
+    <category>Meta</category>
+    <category>spidr-2.0</category>
+  </item>
+  <item>
+    <title>Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation</title>
+    <link>https://huggingface.co/papers/2612.29327</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-a9df8b74</guid>
+    <pubDate>Thu, 17 Dec 2026 13:27:25 GMT</pubDate>
+    <description>2 sources: Hugging Face Daily Papers, arXiv cs.CL (LLM-filtered). Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>research</category>
+  </item>
+  <item>
+    <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
+    <link>https://www.wired.com/story/dune-ai-weapons-warfare/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-31a85a76</guid>
+    <pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate>
+    <description>WIRED AI. Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+    <category>Thinking Machines</category>
+  </item>
+  <item>
+    <title>OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)</title>
+    <link>https://www.techmeme.com/261218/p47#a261218p47</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-4fbbe381</guid>
+    <pubDate>Sat, 19 Dec 2026 03:05:01 GMT</pubDate>
+    <description>Techmeme. OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time — the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>OpenAI</category>
+    <category>Codex</category>
+  </item>
+  <item>
+    <title>Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; (Sam McCandlish/Anthropic)</title>
+    <link>https://www.techmeme.com/261218/p46#a261218p46</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-f9fc0afb</guid>
+    <pubDate>Sat, 19 Dec 2026 02:41:56 GMT</pubDate>
+    <description>Techmeme. Sam McCandlish / Anthropic : Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety” — We&apos;re expanding safeguards on the use of Claude for AI research. Starting with our next…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>Anthropic</category>
+  </item>
+  <item>
+    <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+    <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9c4e8c25</guid>
+    <pubDate>Fri, 18 Dec 2026 22:05:00 GMT</pubDate>
+    <description>Google Research. Machine Intelligence</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>safety</category>
+    <category>research</category>
+    <category>Google</category>
+  </item>
+  <item>
+    <title>Neel Nanda, a lead on Google DeepMind&apos;s interpretability team, resigns to join METR, calls for pacing AI development and warns of an &quot;AI Chernobyl&quot; (Nick Robins-Early/The Guardian)</title>
+    <link>https://www.techmeme.com/261218/p39#a261218p39</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-920d7d80</guid>
+    <pubDate>Fri, 18 Dec 2026 22:51:21 GMT</pubDate>
+    <description>Techmeme. Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind&apos;s interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl” — Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>Google</category>
+    <category>Google DeepMind</category>
+  </item>
+  <item>
+    <title>OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer (Wall Street Journal)</title>
+    <link>https://www.techmeme.com/261218/p36#a261218p36</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-1b9c17fc</guid>
+    <pubDate>Fri, 18 Dec 2026 21:45:02 GMT</pubDate>
+    <description>Techmeme. Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer — The company&apos;s previous executive overseeing safety teams clashed with some researchers over…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)</title>
+    <link>https://www.techmeme.com/261218/p28#a261218p28</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-6863e845</guid>
+    <pubDate>Fri, 18 Dec 2026 19:36:05 GMT</pubDate>
+    <description>Techmeme. Iain Martin / Forbes : Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation — A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>funding</category>
+    <category>pricing</category>
+  </item>
+  <item>
+    <title>Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)</title>
+    <link>https://www.techmeme.com/261218/p20#a261218p20</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-8e08f0b6</guid>
+    <pubDate>Fri, 18 Dec 2026 16:25:01 GMT</pubDate>
+    <description>Techmeme. Sabrina Ortiz / The Deep View : Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more — If you thought Google was done with the periodic table for model naming, think…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>pricing</category>
+    <category>tooling</category>
+    <category>Google</category>
+  </item>
+  <item>
+    <title>Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China</title>
+    <link>https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9996f356</guid>
+    <pubDate>Fri, 18 Dec 2026 11:49:29 GMT</pubDate>
+    <description>The Decoder. Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Mistral</category>
+    <category>Mistral 5 Flash</category>
+  </item>
+  <item>
+    <title>llm-openai-via-codex 0.1a1</title>
+    <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-b7a367fb</guid>
+    <pubDate>Fri, 18 Dec 2026 07:10:13 GMT</pubDate>
+    <description>Simon Willison. Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>pricing</category>
+    <category>OpenAI</category>
+    <category>ChatGPT</category>
+    <category>Codex</category>
+  </item>
+  <item>
+    <title>Introducing EmbeddingGemma for Biomedicine</title>
+    <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-20dad2b5</guid>
+    <pubDate>Thu, 17 Dec 2026 17:00:00 GMT</pubDate>
+    <description>Google AI. Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Google</category>
+  </item>
+  <item>
+    <title>“Reject all” didn’t stop tracking on popular websites where the click worked</title>
+    <link>https://opendingo.com/research/2026-11-popular-websites</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-15991501</guid>
+    <pubDate>Sat, 19 Dec 2026 05:17:10 GMT</pubDate>
+    <description>Hacker News: OpenAI (50+ points). 287 points · 141 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>Sources: Jensen Huang aggressively pushed back against the Biden administration&apos;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)</title>
+    <link>https://www.techmeme.com/261218/p42#a261218p42</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-b4327eac</guid>
+    <pubDate>Sat, 19 Dec 2026 00:06:08 GMT</pubDate>
+    <description>Techmeme. New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration&apos;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice — New accounts of the Nvidia chief&apos;s campaign against export controls during the Biden administration…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+    <category>NVIDIA</category>
+  </item>
+  <item>
+    <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+    <link>https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-1da200e0</guid>
+    <pubDate>Fri, 18 Dec 2026 23:43:27 GMT</pubDate>
+    <description>TechCrunch AI. Andreessen Horowitz&apos;s star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn&apos;t scare him.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+  </item>
+  <item>
+    <title>Ollama v0.40.24</title>
+    <link>https://github.com/ollama/ollama/releases/tag/v0.40.24</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-27daf0b1</guid>
+    <pubDate>Fri, 18 Dec 2026 06:35:52 GMT</pubDate>
+    <description>Ollama releases. MolmoWeb2 Ai2&apos;s molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2&apos;s Chrome…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Ollama</category>
+  </item>
+  <item>
+    <title>New model on Hugging Face: nvidia/Nemotron-Labs-Cascade-3-30B-A3B</title>
+    <link>https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-5a600f04</guid>
+    <pubDate>Fri, 18 Dec 2026 05:31:50 GMT</pubDate>
+    <description>Hugging Face: NVIDIA models. text-generation · 144 likes · 0 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Hugging Face</category>
+    <category>NVIDIA</category>
+    <category>Nemotron-Labs-Cascade-3-30B-A3B</category>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,1146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>AI News Tracker</title>
+  <subtitle>Deduplicated, tagged and scored AI news. Title, link and a short excerpt only.</subtitle>
+  <id>urn:ai-news-tracker:feed</id>
+  <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.atom"/>
+  <link rel="alternate" type="text/html" href="https://0xmortuex.github.io/ai-news-tracker/"/>
+  <updated>2026-12-19T11:14:24Z</updated>
+  <generator>ai-news-tracker/1</generator>
+  <entry>
+    <id>urn:ai-news-tracker:0c10f50768ccccc2</id>
+    <title>Google Deepmind safety researcher steps down, warns we could lose control of AI</title>
+    <link rel="alternate" href="https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/"/>
+    <published>2026-12-19T11:09:35Z</published>
+    <updated>2026-12-19T11:09:35Z</updated>
+    <author><name>The Decoder</name></author>
+    <summary type="text">Neel Nanda, head of Google Deepmind&apos;s interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He&apos;s…</summary>
+    <category term="other"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:155416ba6d6dff3d</id>
+    <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
+    <link rel="alternate" href="https://www.wired.com/story/dune-ai-weapons-warfare/"/>
+    <published>2026-12-19T11:00:00Z</published>
+    <updated>2026-12-19T11:00:00Z</updated>
+    <author><name>WIRED AI</name></author>
+    <summary type="text">Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</summary>
+    <category term="policy"/>
+    <category term="regulation"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:8c82a66599bb47f6</id>
+    <title>ChatGPT Skydive Windows&apos;a geldi</title>
+    <link rel="alternate" href="https://shiftdelete.net/chatgpt-skydive-windows"/>
+    <published>2026-12-19T10:58:29Z</published>
+    <updated>2026-12-19T10:58:29Z</updated>
+    <author><name>ShiftDelete.Net</name></author>
+    <summary type="text">Bilgisayarı sesle ya da yazıyla yöneten Skydive, Mac&apos;in ardından Windows uygulamasına da ulaştı. Türkiye&apos;deki Plus aboneleri de özelliği yılbaşı kampanyasıyla haftada 1 saat ücretsiz deneyebiliyor.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:67eeb241e5f08c36</id>
+    <title>A look at Micron&apos;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261219/p9#a261219p9"/>
+    <published>2026-12-19T10:35:01Z</published>
+    <updated>2026-12-19T10:35:01Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">CNBC : A look at Micron&apos;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment — An abandoned Nestl&amp;eacute; factory in upstate New York, roughly 90 miles south of the Canadian border by car …</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:7f24160870078337</id>
+    <title>llama.cpp release b13504</title>
+    <link rel="alternate" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13504"/>
+    <published>2026-12-19T10:10:13Z</published>
+    <updated>2026-12-19T10:10:13Z</updated>
+    <author><name>llama.cpp releases</name></author>
+    <summary type="text">opencl : fix group norm fusion and partial groups ( #35169 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83867658 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux…</summary>
+    <category term="tool"/>
+    <category term="open-weights"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ded6b966183532e2</id>
+    <title>llama.cpp release b13506</title>
+    <link rel="alternate" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13506"/>
+    <published>2026-12-19T10:06:11Z</published>
+    <updated>2026-12-19T10:06:11Z</updated>
+    <author><name>llama.cpp releases</name></author>
+    <summary type="text">vulkan: grow FA scratch buffer in larger steps ( #34871 )</summary>
+    <category term="tool"/>
+    <category term="open-weights"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:8d7697861a87d4fa</id>
+    <title>Meta&apos;s Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory</title>
+    <link rel="alternate" href="https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"/>
+    <published>2026-12-19T10:00:53Z</published>
+    <updated>2026-12-19T10:00:53Z</updated>
+    <author><name>The Decoder</name></author>
+    <summary type="text">Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic…</summary>
+    <category term="other"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:6ce676d3cc731cc8</id>
+    <title>Samsung, ekranlı akıllı gözlüklerini 2027&apos;de piyasaya sürebilir</title>
+    <link rel="alternate" href="https://www.donanimhaber.com/samsung-ekranli-akilli-gozluklerini-2027-de-piyasaya-surebilir--214418"/>
+    <published>2026-12-19T10:00:00Z</published>
+    <updated>2026-12-19T10:00:00Z</updated>
+    <author><name>DonanimHaber</name></author>
+    <summary type="text">Samsung, Google Gemini entegrasyonuyla dikkat çeken yeni nesil akıllı gözlüklerini 2027 yılında piyasaya sürmeye hazırlanıyor. Cihaz, dahili ekranıyla bilgileri kullanıcıların görüş alanına taşıyacak.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:f8600e70c73f2bb9</id>
+    <title>Ollama v0.40.25</title>
+    <link rel="alternate" href="https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0"/>
+    <published>2026-12-19T09:09:59Z</published>
+    <updated>2026-12-19T09:09:59Z</updated>
+    <author><name>Ollama releases</name></author>
+    <summary type="text">What&apos;s Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662…</summary>
+    <category term="tool"/>
+    <category term="open-weights"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:d23bd95d299f47a8</id>
+    <title>GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation</title>
+    <link rel="alternate" href="https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/"/>
+    <published>2026-12-19T08:50:32Z</published>
+    <updated>2026-12-19T08:50:32Z</updated>
+    <author><name>The Decoder</name></author>
+    <summary type="text">After breaking the previous benchmark through reward hacking, OpenAI&apos;s GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2&apos;s, this time without exploiting any glitches, according to Andon…</summary>
+    <category term="other"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:1470bacacc60a5bd</id>
+    <title>ChatGPT iPhone’da alarm kuruyor ama bu alarmlar Saat’te görünmüyor</title>
+    <link rel="alternate" href="https://www.teknoblog.com/chatgpt-iphone-da-kendi-alarmlarini-kuruyor/"/>
+    <published>2026-12-19T08:25:00Z</published>
+    <updated>2026-12-19T08:25:00Z</updated>
+    <author><name>Teknoblog</name></author>
+    <summary type="text">iPhone’da ChatGPT’ye yarın sabah saat yedide sizi uyandırmasını söyledikten sonra, alarmın kurulup kurulmadığını kontrol etmek için Saat uygulamasını açarsanız, listede böyle bir kayıt göremeyeceksiniz. OpenAI, 17 Aralık’ta duyurduğu yeniliklerle birlikte ChatGPT’ye iPhone’da…</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:6f947a78641490f2</id>
+    <title>Thinking Machines Inkling Interaction&apos;ı açtı</title>
+    <link rel="alternate" href="https://shiftdelete.net/thinking-machines-inkling-interaction-gercek-zamanli-model"/>
+    <published>2026-12-19T08:18:39Z</published>
+    <updated>2026-12-19T08:18:39Z</updated>
+    <author><name>ShiftDelete.Net</name></author>
+    <summary type="text">Mira Murati&apos;nin şirketinin yeni modeli sizi dinlerken konuşabiliyor, ekranınızı izleyebiliyor ve arka planda iş yapabiliyor. Ses testlerinde Gemini 4 Live&apos;ın da önüne geçiyor.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ab71797bbee34ab6</id>
+    <title>Yandex Türkiye&apos;deki büyümesini kurumsal yapay zeka çözümleriyle hızlandıracak</title>
+    <link rel="alternate" href="https://www.aa.com.tr/tr/bilim-teknoloji/yandex-turkiyedeki-buyumesini-kurumsal-yapay-zeka-cozumleriyle-hizlandiracak/4164441"/>
+    <published>2026-12-19T08:16:06Z</published>
+    <updated>2026-12-19T08:16:06Z</updated>
+    <author><name>Anadolu Ajansi Bilim-Teknoloji</name></author>
+    <summary type="text">Yandex Arama Uluslararası Üst Yöneticisi (CEO) Alexander Popovskiy, şirketin 2027&apos;de Türkiye&apos;de işletmelere yönelik yapay zeka çözümlerine odaklanacağını söyledi.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:2d9fb5d05bcd0ba3</id>
+    <title>Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261219/p7#a261219p7"/>
+    <published>2026-12-19T07:20:00Z</published>
+    <updated>2026-12-19T07:20:00Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Clara Murray / Financial Times : Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries — Coders capable of using AI agents can command much higher salaries, according to…</summary>
+    <category term="other"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:2c656faf4382d5d5</id>
+    <title>Google mühendisi, yapay zeka güvenliği konusundaki endişeler nedeniyle istifa etti</title>
+    <link rel="alternate" href="https://www.aa.com.tr/tr/bilim-teknoloji/google-muhendisi-yapay-zeka-guvenligi-konusundaki-endiseler-nedeniyle-istifa-etti/4164394"/>
+    <published>2026-12-19T07:11:08Z</published>
+    <updated>2026-12-19T07:11:08Z</updated>
+    <author><name>Anadolu Ajansi Bilim-Teknoloji</name></author>
+    <summary type="text">Google&apos;ın yapay zeka modellerinin nasıl çalıştığını anlama konusunda çalışan &quot;yorumlanabilirlik&quot; ekibini üç yıl boyunca yönettiğini belirten Google mühendisi Neel Nanda, yapay zeka güvenliği konusundaki endişeler nedeniyle istifa ettiğini açıkladı.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:fb5b692a20757418</id>
+    <title>Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261219/p5#a261219p5"/>
+    <published>2026-12-19T06:50:01Z</published>
+    <updated>2026-12-19T06:50:01Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Cristina Criddle / Financial Times : Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature — Staff have discussed whether sentient AI might one day be entitled to moral…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:e148303097258698</id>
+    <title>X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models</title>
+    <link rel="alternate" href="https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack"/>
+    <published>2026-12-19T06:44:14Z</published>
+    <updated>2026-12-19T06:44:14Z</updated>
+    <author><name>Pandaily</name></author>
+    <summary type="text">X-Humanoid unveiled its third-generation mass-production wheeled humanoid robot for industrial work alongside Pelican-VL 3.0, TG-WGI, and Pelican-Unify 2.0 in Beijing.</summary>
+    <category term="product"/>
+    <category term="china"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ad40322375a53fad</id>
+    <title>Tencent WorkBuddy Integrates Alibaba&apos;s 2.4-Trillion-Parameter Qwen4-Max Model</title>
+    <link rel="alternate" href="https://pandaily.com/tencent-workbuddy-integrates-alibaba-qwen4-max-model"/>
+    <published>2026-12-19T06:44:08Z</published>
+    <updated>2026-12-19T06:44:08Z</updated>
+    <author><name>Pandaily</name></author>
+    <summary type="text">Tencent&apos;s AI office agent WorkBuddy integrated Alibaba&apos;s 2.4-trillion-parameter Qwen4-Max model with native vision and a 1-million-token context window, prioritizing subscribers first.</summary>
+    <category term="other"/>
+    <category term="china"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:f755bed342d56c13</id>
+    <title>Report: Alibaba&apos;s AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261219/p4#a261219p4"/>
+    <published>2026-12-19T06:35:02Z</published>
+    <updated>2026-12-19T06:35:02Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Ann Cao / South China Morning Post : Report: Alibaba&apos;s AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model — Alibaba Group Holding&apos;s annualised recurring revenue (ARR) from artificial…</summary>
+    <category term="other"/>
+    <category term="china"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:6ec7d4fe59984e00</id>
+    <title>[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod</title>
+    <link rel="alternate" href="https://latent.space/p/ainews-gpt-live-1-2/"/>
+    <published>2026-12-19T06:17:33Z</published>
+    <updated>2026-12-19T06:17:33Z</updated>
+    <author><name>Latent Space</name></author>
+    <summary type="text">December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.</summary>
+    <category term="other"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:dfb21fcb61be7935</id>
+    <title>Research: AI-related stocks make up 34% of the average US retail investor&apos;s portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261219/p3#a261219p3"/>
+    <published>2026-12-19T06:05:02Z</published>
+    <updated>2026-12-19T06:05:02Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Harriet Clarfelt / Financial Times : Research: AI-related stocks make up 34% of the average US retail investor&apos;s portfolio, raising fears an AI slowdown could hurt consumers and the wider economy — Concentration of holdings adds to fears that slowdown in the sector could hit…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:a96ef9ab3620ce37</id>
+    <title>Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261219/p2#a261219p2"/>
+    <published>2026-12-19T05:55:14Z</published>
+    <updated>2026-12-19T05:55:14Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Wall Street Journal : Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November — Executives are hiring negotiators and printing crucial records on paper amid increasing hacks…</summary>
+    <category term="paper"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:0b6780f9cf38b575</id>
+    <title>World&apos;s biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks (Lee Harris/Financial Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261219/p1#a261219p1"/>
+    <published>2026-12-19T05:50:00Z</published>
+    <updated>2026-12-19T05:50:00Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Lee Harris / Financial Times : World&apos;s biggest insurance broker Marsh received 141 US cyber insurance claims last week, 10x+ its 2025 weekly average of 13, amid a surge in AI-driven attacks — Insurers are struggling to cope with a deluge of claims from US companies as…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:4a263cef0bb47bde</id>
+    <title>Redmi Pad 3 özellikleri ve fiyatı belli oldu</title>
+    <link rel="alternate" href="https://shiftdelete.net/redmi-pad-3-ozellikleri-fiyati-belli-oldu"/>
+    <published>2026-12-19T05:33:52Z</published>
+    <updated>2026-12-19T05:33:52Z</updated>
+    <author><name>ShiftDelete.Net</name></author>
+    <summary type="text">Xiaomi&apos;nin yeni giriş seviyesi tableti 13 saati aşan video süresi, Helio G100-Ultra+ işlemci ve öğrencilere yönelik yapay zeka araçlarıyla Çin&apos;de satışa çıktı.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:a123c3cfef3407c9</id>
+    <title>“Reject all” didn’t stop tracking on popular websites where the click worked</title>
+    <link rel="alternate" href="https://opendingo.com/research/2026-11-popular-websites"/>
+    <published>2026-12-19T05:17:10Z</published>
+    <updated>2026-12-19T05:17:10Z</updated>
+    <author><name>Hacker News: OpenAI (50+ points)</name></author>
+    <summary type="text">287 points · 141 comments on Hacker News</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:faeb45205150eeee</id>
+    <title>ChatGPT artık Windows’ta da bilgisayarı sesle yönetiyor</title>
+    <link rel="alternate" href="https://www.teknoblog.com/chatgpt-skydive-windows-sesle-kontrol/"/>
+    <published>2026-12-19T05:02:00Z</published>
+    <updated>2026-12-19T05:02:00Z</updated>
+    <author><name>Teknoblog</name></author>
+    <summary type="text">Windows bilgisayarınızda bir sunum hazırlarken, önünüzde açık duran grafiği nasıl değiştireceğinizi ChatGPT’ye sorabilir, hatta bu işi doğrudan ona bırakabilirsiniz. OpenAI, haftanın başında Mac kullanıcılarına sunduğu Skydive özelliğini 18 Aralık’ta ChatGPT’nin Windows…</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:a4239246ca170d80</id>
+    <title>ChatGPT sesli moduna canlı video desteği geldi</title>
+    <link rel="alternate" href="https://shiftdelete.net/chatgpt-canli-video-ekran-paylasimi-gpt-live-1-2"/>
+    <published>2026-12-19T04:31:23Z</published>
+    <updated>2026-12-19T04:31:23Z</updated>
+    <author><name>ShiftDelete.Net</name></author>
+    <summary type="text">Yeni GPT-Live-1.2 modeli aynı anda dinleyip konuşabiliyor ve kameranın gördüklerini anlayabiliyor. Ekran paylaşımı da gelirken ChatGPT&apos;ye Türkçe dahil 15 yeni ses eklendi.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:bca2ddb0f097270f</id>
+    <title>Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft (New York Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p48#a261218p48"/>
+    <published>2026-12-19T04:05:06Z</published>
+    <updated>2026-12-19T04:05:06Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">New York Times : Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft — In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:e7d20cd75ef8a62c</id>
+    <title>OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time (OpenAI)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p47#a261218p47"/>
+    <published>2026-12-19T03:05:01Z</published>
+    <updated>2026-12-19T03:05:01Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">OpenAI : OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time — the key decisions shaping AI to AI itself. Making evidence-based decisions, especially regarding safety and…</summary>
+    <category term="other"/>
+    <category term="research"/>
+    <category term="safety"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ba3b13e63b23a046</id>
+    <title>Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; (Sam McCandlish/Anthropic)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p46#a261218p46"/>
+    <published>2026-12-19T02:41:56Z</published>
+    <updated>2026-12-19T02:41:56Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Sam McCandlish / Anthropic : Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be “unpopular” but “the right thing to do for safety” — We&apos;re expanding safeguards on the use of Claude for AI research. Starting with our next…</summary>
+    <category term="other"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:a17242381b5ec0f7</id>
+    <title>MiniMax Details Finance Last Exam Benchmark Testing AI Agents on Senior Review</title>
+    <link rel="alternate" href="https://pandaily.com/minimax-finance-last-exam-benchmark-ai-agents-financial-workflows"/>
+    <published>2026-12-19T02:06:36Z</published>
+    <updated>2026-12-19T02:06:36Z</updated>
+    <author><name>Pandaily</name></author>
+    <summary type="text">MiniMax&apos;s Finance Last Exam v1.0 tests AI agents on 28 real financial workflows and 1,346 checks, where strict red-line gates keep all eight models below 40.</summary>
+    <category term="other"/>
+    <category term="china"/>
+    <category term="research"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:bb7b4cf5454a0b61</id>
+    <title>Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation</title>
+    <link rel="alternate" href="https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation"/>
+    <published>2026-12-19T02:06:28Z</published>
+    <updated>2026-12-19T02:06:28Z</updated>
+    <author><name>Pandaily</name></author>
+    <summary type="text">Unitree released UnifoLM-WBT-Dataset V3.0 on Hugging Face with 300+ hours and 25,760 G1 teleoperation episodes across 213 tasks in LeRobot v3.0 format.</summary>
+    <category term="product"/>
+    <category term="china"/>
+    <category term="open-weights"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:015112c446b96184</id>
+    <title>DeepSeek Open-Sources 3FS vnext Storage Architecture and System Paper</title>
+    <link rel="alternate" href="https://pandaily.com/deepseek-open-sources-3fs-vnext-storage-architecture-system-paper"/>
+    <published>2026-12-19T02:06:12Z</published>
+    <updated>2026-12-19T02:06:12Z</updated>
+    <author><name>Pandaily</name></author>
+    <summary type="text">DeepSeek open-sourced 3FS vnext with erasure coding and a chunk-API KVCache client, detailing 1 EiB total storage and 100T+ daily tokens in a 15-page paper.</summary>
+    <category term="paper"/>
+    <category term="china"/>
+    <category term="research"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:1a371ef8f12847b5</id>
+    <title>Chinese researcher uses OpenAI to crack encryption maths before being banned</title>
+    <link rel="alternate" href="https://www.scmp.com/tech/tech-trends/article/3378637/chinese-researcher-uses-openai-crack-encryption-maths-being-banned"/>
+    <published>2026-12-19T02:00:13Z</published>
+    <updated>2026-12-19T02:00:13Z</updated>
+    <author><name>SCMP Tech</name></author>
+    <summary type="text">A Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in just 10 hours – before his account was abruptly banned. The…</summary>
+    <category term="policy"/>
+    <category term="china"/>
+    <category term="regulation"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:a6713cad8637ee39</id>
+    <title>OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling (OpenAI)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p44#a261218p44"/>
+    <published>2026-12-19T01:35:01Z</published>
+    <updated>2026-12-19T01:35:01Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">OpenAI : OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling — Developing and optimizing kernels for new silicon has traditionally required a deep understanding of the…</summary>
+    <category term="other"/>
+    <category term="china"/>
+    <category term="chips"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:e5adea3a06ed77bd</id>
+    <title>Güney Kore merkezli WIRobotics, yeni nesil robotlarını CES 2027’de sergileyecek</title>
+    <link rel="alternate" href="https://egirisim.com/2026/12/19/guney-kore-merkezli-wirobotics-yeni-nesil-robotlarini-ces-2027de-sergileyecek/"/>
+    <published>2026-12-19T01:30:33Z</published>
+    <updated>2026-12-19T01:30:33Z</updated>
+    <author><name>Egirisim</name></author>
+    <summary type="text">2021 yılında Samsung Electronics’in eski dört robotik mühendisi tarafından kurulan WIRobotics, insanların hareket kabiliyetini destekleyen giyilebilir robot teknolojileri geliştiriyor. Bugüne kadar 112 milyar Güney Kore wonu yatırım alan girişim, yeni nesil robotlarını Las…</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:f0179ce2d4793ea5</id>
+    <title>MoveEz, karlı yollarda ilerleyebilen robotaksi teknolojisini CES 2027’de sergileyecek</title>
+    <link rel="alternate" href="https://egirisim.com/2026/12/19/moveez-karli-yollarda-ilerleyebilen-robotaksi-teknolojisini-ces-2027de-sergileyecek/"/>
+    <published>2026-12-19T01:15:53Z</published>
+    <updated>2026-12-19T01:15:53Z</updated>
+    <author><name>Egirisim</name></author>
+    <summary type="text">Otonom araçların yaygınlaşmasının önündeki önemli engellerden biri olan zorlu hava koşullarına odaklanan Japonya merkezli MoveEz, geliştirdiği teknolojiyle robotaksilerin kış aylarında da hizmet verebilmesini hedefliyor. Yaklaşık 30 yıllık otonom sürüş araştırmalarına dayanan…</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:b88d0cebb57352f4</id>
+    <title>Meta adds a feature called Interests letting Muse share users&apos; interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p43#a261218p43"/>
+    <published>2026-12-19T00:15:00Z</published>
+    <updated>2026-12-19T00:15:00Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Ina Fried / Axios : Meta adds a feature called Interests letting Muse share users&apos; interests and shopping preferences with Facebook and Instagram; it is on by default for new users — Meta is taking a step toward turning people&apos;s conversations with its Muse AI agent into fuel…</summary>
+    <category term="product"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:13ee484b580c6dc5</id>
+    <title>Sources: Jensen Huang aggressively pushed back against the Biden administration&apos;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p42#a261218p42"/>
+    <published>2026-12-19T00:06:08Z</published>
+    <updated>2026-12-19T00:06:08Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">New York Times : Sources: Jensen Huang aggressively pushed back against the Biden administration&apos;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice — New accounts of the Nvidia chief&apos;s campaign against export controls during the Biden administration…</summary>
+    <category term="policy"/>
+    <category term="regulation"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ba49c79ad5b4a5f8</id>
+    <title>OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p41#a261218p41"/>
+    <published>2026-12-18T23:51:10Z</published>
+    <updated>2026-12-18T23:51:10Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Jay Peters / The Verge : OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 — OpenAI&apos;s speedy computer use tool is coming to a new platform and will briefly be available on more…</summary>
+    <category term="other"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:5d21ce2fab08b703</id>
+    <title>a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse</title>
+    <link rel="alternate" href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"/>
+    <published>2026-12-18T23:43:27Z</published>
+    <updated>2026-12-18T23:43:27Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <summary type="text">Andreessen Horowitz&apos;s star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn&apos;t scare him.</summary>
+    <category term="other"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:c80a1e1806d01da4</id>
+    <title>Letter: Nvidia&apos;s board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang&apos;s return (Emily Birnbaum/Bloomberg)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p40#a261218p40"/>
+    <published>2026-12-18T23:10:00Z</published>
+    <updated>2026-12-18T23:10:00Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Emily Birnbaum / Bloomberg : Letter: Nvidia&apos;s board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang&apos;s return — Treasury Secretary Scott Bessent spoke to Nvidia Corp.&apos;s board while the firm weighed…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:9b06f1bdb3664ada</id>
+    <title>ChatGPT’s Skydive voice control is now on Windows</title>
+    <link rel="alternate" href="https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"/>
+    <published>2026-12-18T23:04:08Z</published>
+    <updated>2026-12-18T23:04:08Z</updated>
+    <author><name>The Verge AI</name></author>
+    <summary type="text">OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it&apos;s now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least…</summary>
+    <category term="other"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:4233e6a7fcb60f7e</id>
+    <title>Neel Nanda, a lead on Google DeepMind&apos;s interpretability team, resigns to join METR, calls for pacing AI development and warns of an &quot;AI Chernobyl&quot; (Nick Robins-Early/The Guardian)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p39#a261218p39"/>
+    <published>2026-12-18T22:51:21Z</published>
+    <updated>2026-12-18T22:51:21Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Nick Robins-Early / The Guardian : Neel Nanda, a lead on Google DeepMind&apos;s interpretability team, resigns to join METR, calls for pacing AI development and warns of an “AI Chernobyl” — Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to…</summary>
+    <category term="other"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:0b9ff3c41c689ae9</id>
+    <title>FTC and DOJ say that reverse acquihires need to go through antitrust review</title>
+    <link rel="alternate" href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"/>
+    <published>2026-12-18T22:37:33Z</published>
+    <updated>2026-12-18T22:37:33Z</updated>
+    <author><name>The Verge AI</name></author>
+    <summary type="text">Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these…</summary>
+    <category term="policy"/>
+    <category term="regulation"/>
+    <category term="funding"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:7df8069ab82b9fd1</id>
+    <title>EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</title>
+    <link rel="alternate" href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"/>
+    <published>2026-12-18T22:19:44Z</published>
+    <updated>2026-12-18T22:19:44Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <summary type="text">The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</summary>
+    <category term="product"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:46fafad04aea11d1</id>
+    <title>AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters (Elad Gil/Elad Blog)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p38#a261218p38"/>
+    <published>2026-12-18T22:15:03Z</published>
+    <updated>2026-12-18T22:15:03Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Elad Gil / Elad Blog : AI capabilities will keep growing exponentially in 2027 as adoption stays linear; agent swarms become default and open models will still lag by 2-3 quarters — Everything continues to accelerate in AI. We are in a period of deep turbulence in tech where…</summary>
+    <category term="other"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:d78bbcf7d262fa9b</id>
+    <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+    <link rel="alternate" href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"/>
+    <published>2026-12-18T22:05:00Z</published>
+    <updated>2026-12-18T22:05:00Z</updated>
+    <author><name>Google Research</name></author>
+    <summary type="text">Machine Intelligence</summary>
+    <category term="paper"/>
+    <category term="research"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:68f9083a56ff8ffa</id>
+    <title>Liselilerin kurduğu teknoloji şirketi dünya çapında büyüyor: Vertex</title>
+    <link rel="alternate" href="https://www.donanimhaber.com/liselilerin-kurdugu-teknoloji-sirketi-dunya-capinda-buyuyor--214407"/>
+    <published>2026-12-18T22:00:00Z</published>
+    <updated>2026-12-18T22:00:00Z</updated>
+    <author><name>DonanimHaber</name></author>
+    <summary type="text">Lise öğrencilerinin kurduğu Vertex, Teknopark İstanbul&apos;un bugüne kadar kabul ettiği en genç girişim oldu. Şirketin geliştirdiği yapay zeka platformu Cortex ise 190&apos;dan fazla ülkeye erişti.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:1d8802d1273589c2</id>
+    <title>Mom sues Google, says Gemini urged teen daughter to run away</title>
+    <link rel="alternate" href="https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"/>
+    <published>2026-12-18T21:59:31Z</published>
+    <updated>2026-12-18T21:59:31Z</updated>
+    <author><name>Ars Technica AI</name></author>
+    <summary type="text">Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”</summary>
+    <category term="policy"/>
+    <category term="regulation"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:d351c974c5deb581</id>
+    <title>Anthropic stock closes up 12.78%, lifting the company&apos;s market cap above $2T for the first time, as investors&apos; confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p37#a261218p37"/>
+    <published>2026-12-18T21:51:08Z</published>
+    <updated>2026-12-18T21:51:08Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Ashley Capoot / CNBC : Anthropic stock closes up 12.78%, lifting the company&apos;s market cap above $2T for the first time, as investors&apos; confidence in the AI trade appears to rebound — Shares of Anthropic closed up 12% on Friday, lifting the artificial intelligence company&apos;s…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:291ec868c002ec89</id>
+    <title>OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer (Wall Street Journal)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p36#a261218p36"/>
+    <published>2026-12-18T21:45:02Z</published>
+    <updated>2026-12-18T21:45:02Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Wall Street Journal : OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company&apos;s safety teams, reversing a decision made earlier in the summer — The company&apos;s previous executive overseeing safety teams clashed with some researchers over…</summary>
+    <category term="other"/>
+    <category term="research"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ef69a1b61a8872f9</id>
+    <title>A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 &quot;Flawed&quot;, and a new audit found issues in all five benchmarks it examined (Hamel&apos;s Blog)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p34#a261218p34"/>
+    <published>2026-12-18T21:00:53Z</published>
+    <updated>2026-12-18T21:00:53Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Hamel&apos;s Blog : A look at the flaws in AI benchmarks that steer spending: Epoch AI rated 12 of 19 “Flawed”, and a new audit found issues in all five benchmarks it examined — Don&apos;t use somebody else&apos;s score to choose a model. — AUTHORS — Table Of Contents — Background</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:3b7112032653616a</id>
+    <title>Anthropic wants to pace AI development. Wall Street is betting on acceleration.</title>
+    <link rel="alternate" href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"/>
+    <published>2026-12-18T20:48:26Z</published>
+    <updated>2026-12-18T20:48:26Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <summary type="text">Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</summary>
+    <category term="policy"/>
+    <category term="regulation"/>
+    <category term="research"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:22565b48d3b4d77c</id>
+    <title>Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p33#a261218p33"/>
+    <published>2026-12-18T20:40:03Z</published>
+    <updated>2026-12-18T20:40:03Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Greg Otto / CyberScoop : Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 — Citing an AI-accelerated threat landscape, Microsoft moves up its migration deadline to the…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:673d1ec28202082a</id>
+    <title>Claude Code v2.1.353</title>
+    <link rel="alternate" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353"/>
+    <published>2026-12-18T20:34:55Z</published>
+    <updated>2026-12-18T20:34:55Z</updated>
+    <author><name>Claude Code releases</name></author>
+    <summary type="text">What&apos;s changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt…</summary>
+    <category term="tool"/>
+    <category term="tools"/>
+    <category term="open-weights"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:f2036ad698ce9c5f</id>
+    <title>Google, Gemini Helium’u ücretsiz hesaplara da açıyor</title>
+    <link rel="alternate" href="https://www.teknoblog.com/gemini-helium-ucretsiz-hesaplara-da-geliyor/"/>
+    <published>2026-12-18T20:27:00Z</published>
+    <updated>2026-12-18T20:27:00Z</updated>
+    <author><name>Teknoblog</name></author>
+    <summary type="text">Gemini Helium ücretsiz hesaplarda otomatik model seçimiyle artık devreye girerken Google Arama’daki Yapay Zeka Modu’nda Pro veya Ultra aboneliği gerekiyor. Google, Gemini Helium’u ücretsiz hesaplara da açıyor haberi ilk önce Teknoblog üzerinde yayımlandı.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:c0f352b74a5c75cc</id>
+    <title>An air traffic controller turned whistleblower tells Congress that the FAA&apos;s rollout of an AI tool is confusing controllers and putting flight safety at risk (Allyson Versprille/Bloomberg)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p31#a261218p31"/>
+    <published>2026-12-18T20:00:49Z</published>
+    <updated>2026-12-18T20:00:49Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Allyson Versprille / Bloomberg : An air traffic controller turned whistleblower tells Congress that the FAA&apos;s rollout of an AI tool is confusing controllers and putting flight safety at risk — The Federal Aviation Administration&apos;s rapid rollout of a new artificial intelligence…</summary>
+    <category term="policy"/>
+    <category term="regulation"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:2d45cb4228140f28</id>
+    <title>Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future</title>
+    <link rel="alternate" href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"/>
+    <published>2026-12-18T20:00:47Z</published>
+    <updated>2026-12-18T20:00:47Z</updated>
+    <author><name>Meta Newsroom</name></author>
+    <summary type="text">This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone…</summary>
+    <category term="product"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:146514228311034d</id>
+    <title>GPT-6.3 Astra gözetim aracına dönüştü: Dudak okumada kullanılıyor</title>
+    <link rel="alternate" href="https://www.donanimhaber.com/gpt-6-3-astra-gozetim-aracina-donustu-dudak-okuyor--214384"/>
+    <published>2026-12-18T19:50:00Z</published>
+    <updated>2026-12-18T19:50:00Z</updated>
+    <author><name>DonanimHaber</name></author>
+    <summary type="text">OpenAI&apos;ın yeni AI modeli GPT-6.3 Astra, dudak okuyarak konuşmaları çözme, el yazısını tahmin etme ve parçalanmış belgeleri yeniden oluşturma yetenekleriyle gizlilik tartışması başlattı.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:31f53144efefb1cc</id>
+    <title>Mathematical proof discovery with Gemini</title>
+    <link rel="alternate" href="https://research.google/blog/mathematical-proof-discovery-with-gemini/"/>
+    <published>2026-12-18T19:40:00Z</published>
+    <updated>2026-12-18T19:40:00Z</updated>
+    <author><name>Google Research</name></author>
+    <summary type="text">Algorithms &amp; Theory</summary>
+    <category term="paper"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:fdc532a819121c86</id>
+    <title>Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation (Iain Martin/Forbes)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p28#a261218p28"/>
+    <published>2026-12-18T19:36:05Z</published>
+    <updated>2026-12-18T19:36:05Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Iain Martin / Forbes : Sources: Current Research Labs, whose founders helped pioneer tech that could make chatbots cheaper to build, is in talks to raise $200M+ at a $2.5B valuation — A team of top AI researchers from Harvard, Stanford and Carnegie Mellon are in talks to raise…</summary>
+    <category term="funding"/>
+    <category term="funding"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:3118998751c68d40</id>
+    <title>Microsoft, kuantum sonrası kriptografiye geçiş sürecini hızlandırıyor</title>
+    <link rel="alternate" href="https://www.aa.com.tr/tr/bilim-teknoloji/microsoft-kuantum-sonrasi-kriptografiye-gecis-surecini-hizlandiriyor/4164225"/>
+    <published>2026-12-18T19:31:24Z</published>
+    <updated>2026-12-18T19:31:24Z</updated>
+    <author><name>Anadolu Ajansi Bilim-Teknoloji</name></author>
+    <summary type="text">ABD&apos;li teknoloji şirketi Microsoft, yapay zeka destekli saldırıların mevcut şifreleme algoritmalarındaki zayıflıkları ortaya çıkarma riskini artırması üzerine, &quot;Kuantum Sonrası Kriptografi&quot; standartlarına geçiş hedefini 2029&apos;dan 2027 sonuna çekti.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:79da93e85abb47c7</id>
+    <title>ChatGPT konuşurken telefonun ekranını da takip edebiliyor</title>
+    <link rel="alternate" href="https://www.teknoblog.com/chatgpt-sesli-modda-canli-videoyu-takip-ediyor/"/>
+    <published>2026-12-18T19:15:00Z</published>
+    <updated>2026-12-18T19:15:00Z</updated>
+    <author><name>Teknoblog</name></author>
+    <summary type="text">ChatGPT sesli modda artık konuşurken kamera görüntüsünü ve paylaşılan ekranı takip edebiliyor, OpenAI’ın eklediği 15 yeni ses arasında Türkçe de yer alıyor. ChatGPT konuşurken telefonun ekranını da takip edebiliyor haberi ilk önce Teknoblog üzerinde yayımlandı.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:9c257923b4794c82</id>
+    <title>Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades (Financial Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p27#a261218p27"/>
+    <published>2026-12-18T19:15:00Z</published>
+    <updated>2026-12-18T19:15:00Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Financial Times : Robinhood now lets its ~30M US customers trade stocks and more via ChatGPT, Muse, and Grok Bot plugins; Grok Bot users can opt out of human approval of trades — Retail-focused brokerages are competing to make artificial intelligence available to traders…</summary>
+    <category term="other"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:f2c945da045bae76</id>
+    <title>Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks</title>
+    <link rel="alternate" href="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"/>
+    <published>2026-12-18T19:14:55Z</published>
+    <updated>2026-12-18T19:14:55Z</updated>
+    <author><name>The Decoder</name></author>
+    <summary type="text">Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today&apos;s encryption. The company is also joining the Post-Quantum Cryptography…</summary>
+    <category term="other"/>
+    <category term="safety"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:6716de134584952d</id>
+    <title>Thinking Machines, gerçek zamanlı etkileşim kurup konuşabilen yapay zekâsını yayınladı</title>
+    <link rel="alternate" href="https://www.donanimhaber.com/thinking-machines-gercek-zamanli-yapay-zeka-modelini-yayinladi--214389"/>
+    <published>2026-12-18T19:10:00Z</published>
+    <updated>2026-12-18T19:10:00Z</updated>
+    <author><name>DonanimHaber</name></author>
+    <summary type="text">OpenAI&apos;ın eski CTO&apos;su Mira Murati&apos;nin kurduğu Thinking Machines, ses, görüntü ve ekran paylaşımını destekleyen gerçek zamanlı yapay zekâ modelini sınırlı erişimle kullanıma açtı.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:5e43f9478c3a7f32</id>
+    <title>ComfyUI v0.49.3</title>
+    <link rel="alternate" href="https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3"/>
+    <published>2026-12-18T19:03:43Z</published>
+    <updated>2026-12-18T19:03:43Z</updated>
+    <author><name>ComfyUI releases</name></author>
+    <category term="tool"/>
+    <category term="open-weights"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:0d73dce942d7cfc2</id>
+    <title>llama.cpp release b13467</title>
+    <link rel="alternate" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13467"/>
+    <published>2026-12-18T19:01:24Z</published>
+    <updated>2026-12-18T19:01:24Z</updated>
+    <author><name>llama.cpp releases</name></author>
+    <summary type="text">tests : split test-backend-ops into one file per op group ( #35075 ) tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp…</summary>
+    <category term="tool"/>
+    <category term="open-weights"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:00527fc9a8c1498a</id>
+    <title>Amid Nvidia scandal, Trump administration blacklists Megaspeed unit</title>
+    <link rel="alternate" href="https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit"/>
+    <published>2026-12-18T18:52:37Z</published>
+    <updated>2026-12-18T18:52:37Z</updated>
+    <author><name>SCMP Tech</name></author>
+    <summary type="text">An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia. The US Commerce Department, which…</summary>
+    <category term="other"/>
+    <category term="china"/>
+    <category term="chips"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:2f941963b144f9c9</id>
+    <title>OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October (Paul Sawers/The New Stack)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p26#a261218p26"/>
+    <published>2026-12-18T18:51:15Z</published>
+    <updated>2026-12-18T18:51:15Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Paul Sawers / The New Stack : OpenAI details its Intelligent UI, which combines Markdown, JSX, and JavaScript with a server-side compiler and has served all ChatGPT responses since October — “Seeing is believing,” “a picture is worth a thousand words,” “actions speak louder…</summary>
+    <category term="tool"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:fff1187966682161</id>
+    <title>Huawei’den büyük hedef: 2027&apos;de 2 milyon AI çipi üretecek</title>
+    <link rel="alternate" href="https://www.donanimhaber.com/huawei-den-buyuk-hedef-2027-de-2-milyon-ai-cipi-uretecek--214392"/>
+    <published>2026-12-18T18:47:00Z</published>
+    <updated>2026-12-18T18:47:00Z</updated>
+    <author><name>DonanimHaber</name></author>
+    <summary type="text">Huawei, 2027&apos;de yapay zeka çipi sevkiyatını 2 milyon adedin üzerine çıkarmayı hedefliyor. Ancak Çin&apos;deki üretim ve bellek sıkıntısı bu planı sekteye uğratabilir.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+    <category term="china"/>
+    <category term="chips"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:be12caf3089a2af4</id>
+    <title>Teknoblog Podcast: TikTok’a rekor ceza, GPT-6.3 Astra’nın şifre riski ve Tesla FSD</title>
+    <link rel="alternate" href="https://www.teknoblog.com/teknoblog-podcast-18-aralik-2026-tiktok-rekor-ceza-gpt-astra/"/>
+    <published>2026-12-18T18:45:53Z</published>
+    <updated>2026-12-18T18:45:53Z</updated>
+    <author><name>Teknoblog</name></author>
+    <summary type="text">Teknoblog Podcast&apos;in 18 Aralık 2026 bölümünde TikTok&apos;a kesilen rekor cezayı, Nvidia çiplerini, GPT-6.3 Astra&apos;nın şifre riskini, Siri AI Türkçe&apos;yi ve Tesla FSD&apos;yi konuştuk. Teknoblog Podcast: TikTok’a rekor ceza, GPT-6.3 Astra’nın şifre riski ve Tesla FSD haberi ilk önce…</summary>
+    <category term="other"/>
+    <category term="chips"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:2229bf4ae61bfef8</id>
+    <title>Google launches Gemini Helium, a fast new AI model for everyday work and AI agents</title>
+    <link rel="alternate" href="https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/"/>
+    <published>2026-12-18T18:34:29Z</published>
+    <updated>2026-12-18T18:34:29Z</updated>
+    <author><name>The Decoder</name></author>
+    <summary type="text">Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The…</summary>
+    <category term="model-release"/>
+    <category term="llm"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:54092eafef1c44ac</id>
+    <title>Swarmholler: Search Anna&apos;s Archive and other book and paper catalogs offline</title>
+    <link rel="alternate" href="https://github.com/emberian/swarmholler"/>
+    <published>2026-12-18T18:04:36Z</published>
+    <updated>2026-12-18T18:04:36Z</updated>
+    <author><name>Hacker News: OpenAI (50+ points)</name></author>
+    <summary type="text">304 points · 22 comments on Hacker News</summary>
+    <category term="paper"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:0f252200e3f7321a</id>
+    <title>Drone swarm talks like dolphins to hide military comms while hunting subs</title>
+    <link rel="alternate" href="https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"/>
+    <published>2026-12-18T17:59:32Z</published>
+    <updated>2026-12-18T17:59:32Z</updated>
+    <author><name>Ars Technica AI</name></author>
+    <summary type="text">Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:b060433a3bc04a57</id>
+    <title>The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
+    <link rel="alternate" href="https://latent.space/p/databricks-unity-ontology/"/>
+    <published>2026-12-18T17:59:00Z</published>
+    <updated>2026-12-18T17:59:00Z</updated>
+    <author><name>Latent Space</name></author>
+    <summary type="text">Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.</summary>
+    <category term="product"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:961a98721f4f2a4f</id>
+    <title>Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus&apos;s Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p24#a261218p24"/>
+    <published>2026-12-18T17:55:01Z</published>
+    <updated>2026-12-18T17:55:01Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Artificial Analysis : Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus&apos;s Cost per Task, scoring 5 points ahead of Hydrogen — Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:81712eebd4430177</id>
+    <title>GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time</title>
+    <link rel="alternate" href="https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"/>
+    <published>2026-12-18T17:43:37Z</published>
+    <updated>2026-12-18T17:43:37Z</updated>
+    <author><name>The Decoder</name></author>
+    <summary type="text">OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it&apos;s getting 15 new voices. Developers can now access full-duplex video…</summary>
+    <category term="other"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:b197b88a320c21bc</id>
+    <title>Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p23#a261218p23"/>
+    <published>2026-12-18T17:36:03Z</published>
+    <updated>2026-12-18T17:36:03Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">New York Times : Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement — In a letter to Senator Cory Booker, the company explained why the embattled executive quickly…</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:50a73c9d30671750</id>
+    <title>New model on Hugging Face: facebook/gslm2-6.5b</title>
+    <link rel="alternate" href="https://huggingface.co/facebook/gslm2-6.5b"/>
+    <published>2026-12-18T17:29:48Z</published>
+    <updated>2026-12-18T17:29:48Z</updated>
+    <author><name>Hugging Face: Meta (facebook) models</name></author>
+    <summary type="text">2 likes · 0 downloads</summary>
+    <category term="model-release"/>
+    <category term="open-weights"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:13e3a28794e4754a</id>
+    <title>New model on Hugging Face: facebook/gslm2-1.2b</title>
+    <link rel="alternate" href="https://huggingface.co/facebook/gslm2-1.2b"/>
+    <published>2026-12-18T17:29:31Z</published>
+    <updated>2026-12-18T17:29:31Z</updated>
+    <author><name>Hugging Face: Meta (facebook) models</name></author>
+    <summary type="text">0 likes · 0 downloads</summary>
+    <category term="model-release"/>
+    <category term="open-weights"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:3d539b1329511253</id>
+    <title>New model on Hugging Face: facebook/gslm2-300m</title>
+    <link rel="alternate" href="https://huggingface.co/facebook/gslm2-300m"/>
+    <published>2026-12-18T17:29:21Z</published>
+    <updated>2026-12-18T17:29:21Z</updated>
+    <author><name>Hugging Face: Meta (facebook) models</name></author>
+    <summary type="text">0 likes · 0 downloads</summary>
+    <category term="model-release"/>
+    <category term="open-weights"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:4bfc165b1f563aad</id>
+    <title>New model on Hugging Face: facebook/gslm2-90m</title>
+    <link rel="alternate" href="https://huggingface.co/facebook/gslm2-90m"/>
+    <published>2026-12-18T17:24:23Z</published>
+    <updated>2026-12-18T17:24:23Z</updated>
+    <author><name>Hugging Face: Meta (facebook) models</name></author>
+    <summary type="text">3 likes · 0 downloads</summary>
+    <category term="model-release"/>
+    <category term="open-weights"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:4fb699bfdeb30310</id>
+    <title>New model on Hugging Face: facebook/spidr-2.0</title>
+    <link rel="alternate" href="https://huggingface.co/facebook/spidr-2.0"/>
+    <published>2026-12-18T17:23:39Z</published>
+    <updated>2026-12-18T17:23:39Z</updated>
+    <author><name>Hugging Face: Meta (facebook) models</name></author>
+    <summary type="text">1 likes · 0 downloads</summary>
+    <category term="model-release"/>
+    <category term="open-weights"/>
+    <category term="llm"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:3b85ea98ff34203e</id>
+    <title>OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p22#a261218p22"/>
+    <published>2026-12-18T16:55:01Z</published>
+    <updated>2026-12-18T16:55:01Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Ivan Mehta / TechCrunch : OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots — OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can…</summary>
+    <category term="other"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:8f6c1dc47e7fdc26</id>
+    <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
+    <link rel="alternate" href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"/>
+    <published>2026-12-18T16:53:57Z</published>
+    <updated>2026-12-18T16:53:57Z</updated>
+    <author><name>Google Research</name></author>
+    <summary type="text">Health &amp; Bioscience</summary>
+    <category term="paper"/>
+    <category term="research"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:2d434e68870eb1aa</id>
+    <title>llama.cpp release b13465</title>
+    <link rel="alternate" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13465"/>
+    <published>2026-12-18T16:41:14Z</published>
+    <updated>2026-12-18T16:41:14Z</updated>
+    <author><name>llama.cpp releases</name></author>
+    <summary type="text">ggml-hip : compress the embedded device code by default ( #35094 ) The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past…</summary>
+    <category term="tool"/>
+    <category term="open-weights"/>
+    <category term="tools"/>
+    <category term="chips"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:06d6426bd3ada8fe</id>
+    <title>Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</title>
+    <link rel="alternate" href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/"/>
+    <published>2026-12-18T16:33:45Z</published>
+    <updated>2026-12-18T16:33:45Z</updated>
+    <author><name>Ars Technica AI</name></author>
+    <summary type="text">Gemini Helium outclasses Hydrogen while using fewer tokens.</summary>
+    <category term="product"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ad67aa4b8280fae6</id>
+    <title>Ask HN: Intentional Typos on HN?</title>
+    <link rel="alternate" href="https://news.ycombinator.com/item?id=50953555"/>
+    <published>2026-12-18T16:31:04Z</published>
+    <updated>2026-12-18T16:31:04Z</updated>
+    <author><name>Hacker News: LLM (50+ points)</name></author>
+    <summary type="text">83 points · 166 comments on Hacker News</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:17e228ba1cfb3daa</id>
+    <title>Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p20#a261218p20"/>
+    <published>2026-12-18T16:25:01Z</published>
+    <updated>2026-12-18T16:25:01Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Sabrina Ortiz / The Deep View : Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more — If you thought Google was done with the periodic table for model naming, think…</summary>
+    <category term="tool"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:1379d93d2896248c</id>
+    <title>OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p19#a261218p19"/>
+    <published>2026-12-18T16:22:30Z</published>
+    <updated>2026-12-18T16:22:30Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">OpenAI : OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We&apos;re introducing GPT-Live-1.2, our smartest …</summary>
+    <category term="tool"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:9861c32992772bb4</id>
+    <title>Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen&apos;s top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p18#a261218p18"/>
+    <published>2026-12-18T16:17:32Z</published>
+    <updated>2026-12-18T16:17:32Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">MacKenzie Sigalos / CNBC : Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen&apos;s top intelligence score with 40%+ fewer output tokens — Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the…</summary>
+    <category term="product"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:ab4231ec579a4760</id>
+    <title>DeepSeek, V4.1-Flash-1214 ile yeniden zirvede: Bilgisayarı kendi başına kontrol edebiliyor</title>
+    <link rel="alternate" href="https://www.donanimhaber.com/deepseek-bilgisayar-kullanabilen-yeni-yapay-zekasini-yayinladi--214391"/>
+    <published>2026-12-18T16:15:00Z</published>
+    <updated>2026-12-18T16:15:00Z</updated>
+    <author><name>DonanimHaber</name></author>
+    <summary type="text">DeepSeek yeni modeliyle bir kez daha zirvede. DeepSeek-V4.1-Flash-1214, paralel araç kullanımı ve bilgisayar kontrolü yetenekleriyle önceki sürüme kıyasla önemli iyileştirmeler sunuyor.</summary>
+    <category term="other"/>
+    <category term="china"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:3aeade938fbaf241</id>
+    <title>GPT‑Live‑1.2 with full-duplex video</title>
+    <link rel="alternate" href="https://openai.com/index/introducing-gpt-live-1-2/"/>
+    <published>2026-12-18T16:04:39Z</published>
+    <updated>2026-12-18T16:04:39Z</updated>
+    <author><name>Hacker News: OpenAI (50+ points)</name></author>
+    <summary type="text">442 points · 201 comments on Hacker News</summary>
+    <category term="other"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:2e360d138e172f4c</id>
+    <title>A Kill Switch for AI Chips Is a Security Nightmare</title>
+    <link rel="alternate" href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"/>
+    <published>2026-12-18T16:00:00Z</published>
+    <updated>2026-12-18T16:00:00Z</updated>
+    <author><name>WIRED AI</name></author>
+    <summary type="text">The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.</summary>
+    <category term="other"/>
+    <category term="chips"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:6bce76f2428a65a8</id>
+    <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+    <link rel="alternate" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"/>
+    <published>2026-12-18T16:00:00Z</published>
+    <updated>2026-12-18T16:00:00Z</updated>
+    <author><name>Google AI</name></author>
+    <summary type="text">Look back on a year of progress at Google that transformed how people work, create, and solve problems.</summary>
+    <category term="product"/>
+    <category term="tools"/>
+    <category term="agents"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:d714817ae2f94085</id>
+    <title>OpenAI adds live video chat to ChatGPT</title>
+    <link rel="alternate" href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"/>
+    <published>2026-12-18T16:00:00Z</published>
+    <updated>2026-12-18T16:00:00Z</updated>
+    <author><name>TechCrunch AI</name></author>
+    <summary type="text">This means users can show ChatGPT what&apos;s around them through their phone camera to get answers based on what they&apos;re seeing.</summary>
+    <category term="other"/>
+    <category term="tools"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:23b47368738f477a</id>
+    <title>Gemini Helium yayınlandı</title>
+    <link rel="alternate" href="https://shiftdelete.net/gemini-helium-yayinlandi"/>
+    <published>2026-12-18T15:52:54Z</published>
+    <updated>2026-12-18T15:52:54Z</updated>
+    <author><name>ShiftDelete.Net</name></author>
+    <summary type="text">Hydrogen&apos;ın yerini alan yeni model, aynı fiyatla daha hızlı ve verimli çalışıyor. Helium ayrıca beş düşünme seviyesi ve 1 milyon token&apos;lık bağlam penceresi sunuyor.</summary>
+    <category term="other"/>
+    <category term="turkey"/>
+  </entry>
+  <entry>
+    <id>urn:ai-news-tracker:6d0ce874dc435ee4</id>
+    <title>A US judge approves Disney&apos;s $20M deal to license Character.AI&apos;s tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)</title>
+    <link rel="alternate" href="https://www.techmeme.com/261218/p17#a261218p17"/>
+    <published>2026-12-18T15:51:00Z</published>
+    <updated>2026-12-18T15:51:00Z</updated>
+    <author><name>Techmeme</name></author>
+    <summary type="text">Steven Church / Bloomberg : A US judge approves Disney&apos;s $20M deal to license Character.AI&apos;s tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids — Walt Disney Co. won court permission to license technology behind artificial-intelligence…</summary>
+    <category term="other"/>
+  </entry>
+</feed>
