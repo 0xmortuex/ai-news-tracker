@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI News Tracker: top stories</title>
+  <link>https://0xmortuex.github.io/ai-news-tracker/</link>
+  <description>The highest-scoring AI stories of the last 3 days, one entry per story. Title, link and a short excerpt only.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 26 Dec 2026 14:34:30 GMT</lastBuildDate>
+  <generator>ai-news-tracker/stories-1</generator>
+  <atom:link href="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Quoting Sholto Douglas, Anthropic</title>
+    <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-36160755</guid>
+    <pubDate>Sat, 26 Dec 2026 05:10:47 GMT</pubDate>
+    <description>Simon Willison. 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven&apos;t fixed the issue yet. To get the…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>Anthropic</category>
+  </item>
+  <item>
+    <title>2026 was the year AI pace-quitting became a thing</title>
+    <link>https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-f4864cf3</guid>
+    <pubDate>Fri, 25 Dec 2026 23:25:29 GMT</pubDate>
+    <description>TechCrunch AI. Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Claude Opus 5.6 takes rule-following too far and silently deletes research data</title>
+    <link>https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9b8634e9</guid>
+    <pubDate>Sat, 26 Dec 2026 09:34:32 GMT</pubDate>
+    <description>The Decoder. Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is &quot;too paranoid about rules, laws, and guardrails.&quot; He also says that it hurts productivity at…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>Anthropic</category>
+    <category>Claude Opus 5.6</category>
+  </item>
+  <item>
+    <title>DeepSeek Adds Image Search to Its Search API With Text, Image and Region Queries</title>
+    <link>https://pandaily.com/deepseek-search-api-image-search-text-image-region-queries</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-08435749</guid>
+    <pubDate>Sat, 26 Dec 2026 07:11:21 GMT</pubDate>
+    <description>Pandaily. DeepSeek&apos;s Search API now supports text-to-image and image-to-image search, including region queries, at the same price as text search.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>pricing</category>
+    <category>tooling</category>
+    <category>DeepSeek</category>
+  </item>
+  <item>
+    <title>Nesterov Policy Optimization</title>
+    <link>https://huggingface.co/papers/2612.41057</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-791d67fb</guid>
+    <pubDate>Wed, 23 Dec 2026 19:00:00 GMT</pubDate>
+    <description>2 sources: Hugging Face Daily Papers, arXiv cs.LG (LLM-filtered). Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>research</category>
+  </item>
+  <item>
+    <title>Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</title>
+    <link>https://huggingface.co/papers/2612.41432</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-91291c0f</guid>
+    <pubDate>Wed, 23 Dec 2026 19:00:00 GMT</pubDate>
+    <description>2 sources: Hugging Face Daily Papers, arXiv cs.LG (LLM-filtered). Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>research</category>
+  </item>
+  <item>
+    <title>Sources: the Frontier Model Forum is coordinating AI firms&apos; compliance with Trump&apos;s voluntary safety accord, retaining outside counsel to formalize its work (The Information)</title>
+    <link>https://www.techmeme.com/261225/p7#a261225p7</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-175fd470</guid>
+    <pubDate>Fri, 25 Dec 2026 13:05:01 GMT</pubDate>
+    <description>Techmeme. The Information : Sources: the Frontier Model Forum is coordinating AI firms&apos; compliance with Trump&apos;s voluntary safety accord, retaining outside counsel to formalize its work — Months after the White House abandoned an effort to create a self-regulatory organization for the AI…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Zhipu AI Releases Open Weights for GLM-5.4, a 754B Loop Transformer Flagship</title>
+    <link>https://pandaily.com/zhipu-ai-glm-5-4-open-weights-754b-loop-transformer</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-64f2c068</guid>
+    <pubDate>Fri, 25 Dec 2026 06:54:05 GMT</pubDate>
+    <description>Pandaily. Zhipu AI releases GLM-5.4 weights on Hugging Face and ModelScope, with SGLang, vLLM, TokenSpeed and Transformers support and a custom license.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Zhipu</category>
+    <category>GLM-5.4</category>
+    <category>vLLM</category>
+  </item>
+  <item>
+    <title>Researchers test AI agents on cloning popular open-source software without source code</title>
+    <link>https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-dcb1cd9f</guid>
+    <pubDate>Sat, 26 Dec 2026 08:12:33 GMT</pubDate>
+    <description>The Decoder. ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>tooling</category>
+    <category>Anthropic</category>
+    <category>OpenAI</category>
+    <category>Claude Sonnet 5.5</category>
+    <category>GPT-6.1-Sol</category>
+  </item>
+  <item>
+    <title>Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&apos;re benefitting from their content without sharing the benefits($$)&quot; (Dominic Preston/The Verge)</title>
+    <link>https://www.techmeme.com/261224/p26#a261224p26</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-ce3726c1</guid>
+    <pubDate>Fri, 25 Dec 2026 01:20:00 GMT</pubDate>
+    <description>Techmeme. Dominic Preston / The Verge : Filing: Meta staff discussed how AI answers could hurt sites used for training; one said “we&apos;re benefitting from their content without sharing the benefits($$)” — An unredacted filing from Entrepreneur magazine&apos;s lawsuit reveals Meta knew the risk…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+    <category>Meta</category>
+  </item>
+  <item>
+    <title>Don&apos;t push ChatGPT and other chatbots too hard on medical advice, study warns</title>
+    <link>https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9dd9b7bf</guid>
+    <pubDate>Sat, 26 Dec 2026 13:36:24 GMT</pubDate>
+    <description>The Decoder. GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they&apos;re quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>OpenAI</category>
+    <category>Claude Opus 4.7</category>
+    <category>GPT-5.5</category>
+    <category>ChatGPT</category>
+  </item>
+  <item>
+    <title>Ask HN: What fiction books have you been reading in 2026?</title>
+    <link>https://news.ycombinator.com/item?id=51053147</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-bd8dc2da</guid>
+    <pubDate>Fri, 25 Dec 2026 19:53:20 GMT</pubDate>
+    <description>Hacker News: LLM (50+ points). 510 points · 757 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+    <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-f50625e8</guid>
+    <pubDate>Fri, 25 Dec 2026 11:31:54 GMT</pubDate>
+    <description>Simon Willison. How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>tooling</category>
+    <category>Anthropic</category>
+    <category>Claude Code</category>
+  </item>
+  <item>
+    <title>Phancy Open-Sources Phai-E1, a 4B On-Device Planner for Robot Task Planning</title>
+    <link>https://pandaily.com/phancy-phai-e1-4b-on-device-robot-planner-open-source</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-c0fa08dd</guid>
+    <pubDate>Fri, 25 Dec 2026 06:54:08 GMT</pubDate>
+    <description>Pandaily. Phancy releases and open-sources Phai-E1, a 4B on-device robot planning model that plugs into its PhanthyMotus embodied agent framework.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+  </item>
+  <item>
+    <title>Ollama v0.40.26</title>
+    <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-87891a9f</guid>
+    <pubDate>Fri, 25 Dec 2026 00:38:52 GMT</pubDate>
+    <description>Ollama releases. What&apos;s Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Anthropic</category>
+    <category>Ollama</category>
+    <category>Claude Code</category>
+  </item>
+  <item>
+    <title>Abandonment of safe medical advice by LLMs under patient resistance</title>
+    <link>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-4a0bab00</guid>
+    <pubDate>Sat, 26 Dec 2026 06:21:09 GMT</pubDate>
+    <description>Hacker News: LLM (50+ points). 117 points · 133 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>Evil Attractor States in LLMs</title>
+    <link>https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9e602ae1</guid>
+    <pubDate>Fri, 25 Dec 2026 23:17:07 GMT</pubDate>
+    <description>Hacker News: LLM (50+ points). 232 points · 156 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>FlashCUA is a fast, open-source alternative to OpenAI&apos;s Skydive for computer use</title>
+    <link>https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-05a25125</guid>
+    <pubDate>Fri, 25 Dec 2026 19:35:47 GMT</pubDate>
+    <description>The Decoder. Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>tooling</category>
+    <category>OpenAI</category>
+    <category>Qwen 4</category>
+    <category>Qwen4 35B</category>
+  </item>
+  <item>
+    <title>Pelican brass band Christmas carols</title>
+    <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-cf238487</guid>
+    <pubDate>Fri, 25 Dec 2026 15:45:33 GMT</pubDate>
+    <description>Simon Willison. For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don&apos;t miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>Anthropic</category>
+    <category>Opus 5.6</category>
+  </item>
+  <item>
+    <title>Pope Leo XIV warns of AI risks in his Christmas sermon, decrying &quot;the tendency to subjugate human life to economic interests and the pursuit of power&quot; (Joshua McElwee/Reuters)</title>
+    <link>https://www.techmeme.com/261225/p4#a261225p4</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-7d2a65ab</guid>
+    <pubDate>Fri, 25 Dec 2026 10:55:01 GMT</pubDate>
+    <description>Techmeme. Joshua McElwee / Reuters : Pope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power” — Pope Leo warned of the risks posed by artificial intelligence in his Christmas sermon on Friday…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+  </item>
+  <item>
+    <title>vLLM v0.36.0</title>
+    <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-43938931</guid>
+    <pubDate>Fri, 25 Dec 2026 10:21:27 GMT</pubDate>
+    <description>vLLM releases. v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models &amp; multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #60650 , #74366 ); Amazon-FMR Ergo on NVIDIA…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Amazon</category>
+    <category>NVIDIA</category>
+    <category>Intel</category>
+    <category>AMD</category>
+  </item>
+  <item>
+    <title>OpenAI Codex now refuses to compose original music via MIDI, notation, and code</title>
+    <link>https://github.com/openai/codex/issues/70477</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-a422c2b9</guid>
+    <pubDate>Thu, 24 Dec 2026 20:02:13 GMT</pubDate>
+    <description>Hacker News: OpenAI (50+ points). 524 points · 231 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>policy</category>
+    <category>OpenAI</category>
+    <category>Codex</category>
+  </item>
+  <item>
+    <title>AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half</title>
+    <link>https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-cd5a3916</guid>
+    <pubDate>Sat, 26 Dec 2026 11:32:50 GMT</pubDate>
+    <description>The Decoder. Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>research</category>
+  </item>
+  <item>
+    <title>Meta employees knew AI answers might ‘drive traffic away from publishers’</title>
+    <link>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-037afdf0</guid>
+    <pubDate>Thu, 24 Dec 2026 13:08:03 GMT</pubDate>
+    <description>The Verge AI. An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that &quot;we&apos;re benefitting from their content without sharing the…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+    <category>Meta</category>
+  </item>
+  <item>
+    <title>OpenAI is pushing for a federal agency to oversee the world&apos;s most powerful AI</title>
+    <link>https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-73378bcf</guid>
+    <pubDate>Thu, 24 Dec 2026 09:55:58 GMT</pubDate>
+    <description>The Decoder. OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies&apos; secrecy, and more (Parmy Olson/Bloomberg)</title>
+    <link>https://www.techmeme.com/261226/p6#a261226p6</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-b744c808</guid>
+    <pubDate>Sat, 26 Dec 2026 12:30:16 GMT</pubDate>
+    <description>Techmeme. Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies&apos; secrecy, and more — For a dismal reminder of our moral shortcomings, look no further than how humans treat…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+    <link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-c17537d9</guid>
+    <pubDate>Sat, 26 Dec 2026 10:30:00 GMT</pubDate>
+    <description>WIRED AI. Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>Google</category>
+  </item>
+  <item>
+    <title>Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&apos;s voice, accent and all</title>
+    <link>https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-725abce6</guid>
+    <pubDate>Sat, 26 Dec 2026 10:19:36 GMT</pubDate>
+    <description>The Decoder. Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&apos;s voice, accent and all appeared first on…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>Alibaba</category>
+  </item>
+  <item>
+    <title>You’ll Need to Update Your Phone More Often Now</title>
+    <link>https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-412fd966</guid>
+    <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+    <description>WIRED AI. Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>Apple</category>
+    <category>Google</category>
+  </item>
+  <item>
+    <title>Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less</title>
+    <link>https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-bd4ffe52</guid>
+    <pubDate>Sat, 26 Dec 2026 09:48:43 GMT</pubDate>
+    <description>The Decoder. Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>DeepSeek</category>
+    <category>Tencent</category>
+  </item>
+</channel>
+</rss>
