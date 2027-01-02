@@ -1,0 +1,3115 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "AI News Tracker",
+ "home_page_url": "https://0xmortuex.github.io/ai-news-tracker/",
+ "feed_url": "https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.json",
+ "description": "Deduplicated, tagged and scored AI news. Title, link and a short excerpt only.",
+ "language": "en",
+ "items": [
+  {
+   "id": "ed615611aa49f0c8",
+   "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+   "title": "Why AI isn't out to take over the world, according to a Google Deepmind researcher",
+   "content_text": "Google Deepmind's Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box's \"mind,\" we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict…",
+   "date_published": "2027-01-02T09:46:41Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "other",
+    "safety",
+    "Google",
+    "Google DeepMind"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-7639945e",
+    "importance": 18,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "models": [],
+    "topics": [
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "31ec7b5dffa80c65",
+   "url": "https://shiftdelete.net/tesla-optimus-gen-3-futbol-videosu",
+   "title": "Tesla Optimus Gen 3 robotları futbol maçı yaptı",
+   "content_text": "Yeni nesil insansı robot ilk kez görüntülendi. Tesla'ya göre robotlar uzaktan kumanda olmadan yalnızca kendi kameralarıyla oynuyor, videoda kanepe taşıma ve raf düzenleme gibi görevler de var.",
+   "date_published": "2027-01-02T08:07:39Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "policy",
+    "turkey",
+    "regulation"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-133f8d54",
+    "importance": 10,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey",
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "098d43ef84b2d834",
+   "url": "https://www.techmeme.com/270102/p4#a270102p4",
+   "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+   "content_text": "Joshua Franklin / Financial Times : Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats — Salaries stretch into millions of dollars as demand soars for protection…",
+   "date_published": "2027-01-02T07:31:09Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-be7990e2",
+    "importance": 27,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "7dcc1d0a7a02f16e",
+   "url": "https://www.techmeme.com/270102/p3#a270102p3",
+   "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+   "content_text": "South China Morning Post : A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more — Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and…",
+   "date_published": "2027-01-02T06:35:00Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "product",
+    "china",
+    "open-weights",
+    "tools"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-a8299ec3",
+    "importance": 27,
+    "breaking": false,
+    "kind": "product",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8a761bd64ba580c2",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13898",
+   "title": "llama.cpp release b13898: cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454)",
+   "content_text": "cuda : support non-contiguous I64 in ggml_cuda_cpy vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64) Co-authored-by: fokinfs fokinfs@student.bmstu.ru",
+   "date_published": "2027-01-02T06:12:31Z",
+   "authors": [
+    {
+     "name": "llama.cpp releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "chips",
+    "Meta",
+    "NVIDIA"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-a92ef209",
+    "importance": 17,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Meta",
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "open-weights",
+     "tools",
+     "chips"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a4dbfcbad46c07d5",
+   "url": "https://shiftdelete.net/nvidia-rtx-5070-sahte-kart-amazon-rtx-5090-maket",
+   "title": "Nvidia RTX 5070 kutusundan sahte kart çıktı",
+   "content_text": "Ürünü üçüncü taraf bir satıcı değil, doğrudan Amazon satıyordu. Kutudaki iade etiketi, kartın önceki bir alıcı tarafından değiştirilip yeniden satışa döndüğünü düşündürüyor.",
+   "date_published": "2027-01-02T06:07:40Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "NVIDIA"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-b2e524b8",
+    "importance": 10,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a8fad373b7cc1b13",
+   "url": "https://www.techmeme.com/270102/p2#a270102p2",
+   "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+   "content_text": "Barbara Moens / Financial Times : EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data — The European Commission is planning a review of the bloc's legislation to ensure…",
+   "date_published": "2027-01-02T06:01:35Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "policy",
+    "regulation"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-9b53eced",
+    "importance": 35,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "fb93ebac9fea70d1",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate",
+   "title": "China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate",
+   "content_text": "For years, China’s robotics industry has wondered when its “ChatGPT moment” would arrive – the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI’s flagship AI…",
+   "date_published": "2027-01-02T06:00:16Z",
+   "authors": [
+    {
+     "name": "SCMP Tech"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-16b833e0",
+    "importance": 17,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "china",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "0a87e90b7c069816",
+   "url": "https://arxiv.org/abs/2612.49359",
+   "title": "When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models",
+   "content_text": "When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up to 64 answers per problem…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-32a1dc98",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "11e4074ab8eccaa2",
+   "url": "https://arxiv.org/abs/2612.49864",
+   "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+   "content_text": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-c71d459d",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "22062861b0835c2e",
+   "url": "https://arxiv.org/abs/2612.50540",
+   "title": "BB-GRPO: An Uncentered Brevity Bonus for Chain-of-Thought Compression",
+   "content_text": "Reasoning models spend many tokens on chain-of-thought, which raises inference cost. Several length-aware variants of GRPO center the length signal, so long but correct traces receive a negative advantage. We observe that under strong compression such a rule loses accuracy…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "chips",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-338dfb00",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "chips",
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "2712e60188e319cc",
+   "url": "https://arxiv.org/abs/2612.50643",
+   "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+   "content_text": "A thin band of cells can tell us where a tissue section belongs within a stack. Can a general-purpose multimodal language model read clues like this as readily as it reads text? Here, we posed this question to the model across 38 single-cell, spatial, and spatiotemporal…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-a338ea92",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "3d5549298cd03eca",
+   "url": "https://arxiv.org/abs/2612.51184",
+   "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+   "content_text": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-285872e6",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "4b882bf51c55a48b",
+   "url": "https://arxiv.org/abs/2612.50985",
+   "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+   "content_text": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-0ceec8ff",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "4fd408c3deda35b9",
+   "url": "https://arxiv.org/abs/2612.49469",
+   "title": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
+   "content_text": "Aggregation modules combine the token representations of a frozen language model into one text vector, typically from its final layer. However, when a label is built from local information that is composed and aggregated across a text, this information is often accessible at…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-8f7bab5d",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "530166595f9f4b9b",
+   "url": "https://arxiv.org/abs/2612.50332",
+   "title": "Ontology World Models",
+   "content_text": "Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-ba3bd0e1",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "572960dcdfdd3a78",
+   "url": "https://arxiv.org/abs/2612.49322",
+   "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+   "content_text": "Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive initial model. A central challenge is to…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-c81f16e6",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "69c9e81b10f5690e",
+   "url": "https://arxiv.org/abs/2612.49305",
+   "title": "On the reliability of introspective self-reports in language models",
+   "content_text": "Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-910ae94f",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "76164e1ca9850e53",
+   "url": "https://arxiv.org/abs/2612.50131",
+   "title": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+   "content_text": "Large language models (LLMs) are increasingly proposed as diagnostic assistants in industrial automation, yet their ability to execute deterministic physical rules remains insufficiently evaluated at the reasoning-step level. This study addresses fine-grained fault diagnosis…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-6adcb6e9",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "7a19a7d45a97a2d7",
+   "url": "https://arxiv.org/abs/2612.49335",
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "content_text": "Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents",
+    "Perplexity"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-bea858d9",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [
+     "Perplexity"
+    ],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a36ca2c742a5edd0",
+   "url": "https://arxiv.org/abs/2612.50420",
+   "title": "Arena-OM: Agent Harness for Ontology Matching Evaluation",
+   "content_text": "Ontology matching (OM) is a key technique for achieving ontology interoperability. While many OM systems have been developed over the years, OM evaluation has become critical. The variety of OM systems, with different programming languages and customised settings, makes it…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e18bbc0c",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a3f60bcb34070c66",
+   "url": "https://arxiv.org/abs/2612.49454",
+   "title": "Failed Jailbreaks Can Still Break Your LLM",
+   "content_text": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-065b6a18",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b09d6c3ace9b1933",
+   "url": "https://arxiv.org/abs/2612.49306",
+   "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+   "content_text": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-4cb22e7e",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b982ad77a5641fc0",
+   "url": "https://arxiv.org/abs/2612.50186",
+   "title": "Heuristic Learning for Time Series Forecasting: Beating Neural Forecasters with Code and Common Sense",
+   "content_text": "Neural networks forecast time series well because they learn the behaviour of real series from data. We ask whether a large language model (LLM) can write such knowledge down as a program instead. In HeurTS, the LLM reads the past of a dataset and writes a forecaster that…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-3811b8e2",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c000bd5450335c77",
+   "url": "https://arxiv.org/abs/2612.50002",
+   "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+   "content_text": "An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE, a training-free framework for deciding what to ask and when to stop. A large language model (LLM)…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "funding",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-cb38010a",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "funding",
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ca27e21da88db78b",
+   "url": "https://arxiv.org/abs/2612.49276",
+   "title": "Scaling Predictive Coding to Large Language Models",
+   "content_text": "Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-482831ed",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "d6bccfc2125fac3f",
+   "url": "https://arxiv.org/abs/2612.50677",
+   "title": "Pareto Optimization with Agents: A Comparison of Reward Representations in Two Materials Design Tasks",
+   "content_text": "Large language model (LLM)-based agentic workflows for autonomous scientific discovery hold enormous potential for accelerating science, but produce solutions that are difficult for scientists to verify or reason over. Multiobjective Pareto learning offers a potential solution…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-59d50643",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "da0cc4a33fd638d8",
+   "url": "https://arxiv.org/abs/2612.49431",
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "content_text": "Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-0f9f2567",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e78091268fc552f1",
+   "url": "https://arxiv.org/abs/2612.51113",
+   "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+   "content_text": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-eedee119",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e96b8594efbde51a",
+   "url": "https://arxiv.org/abs/2612.51084",
+   "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+   "content_text": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.LG (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "chips",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-8ffa1aa4",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "chips",
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ed8be17efa559bf7",
+   "url": "https://arxiv.org/abs/2612.49216",
+   "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+   "content_text": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-f73f3408",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "fd1ba3256c7eda42",
+   "url": "https://arxiv.org/abs/2612.49295",
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "content_text": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each…",
+   "date_published": "2027-01-02T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.AI (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools",
+    "agents"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-d8562be1",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "25a469da820f6ee3",
+   "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+   "title": "New model on Hugging Face: nvidia/gr00t2-robodojo",
+   "content_text": "robotics · 2 likes · 0 downloads",
+   "date_published": "2027-01-02T04:00:19Z",
+   "authors": [
+    {
+     "name": "Hugging Face: NVIDIA models"
+    }
+   ],
+   "tags": [
+    "model-release",
+    "open-weights",
+    "llm",
+    "Hugging Face",
+    "NVIDIA"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-42288a35",
+    "importance": 41,
+    "breaking": false,
+    "kind": "model-release",
+    "companies": [
+     "Hugging Face",
+     "NVIDIA"
+    ],
+    "models": [
+     "gr00t2-robodojo"
+    ],
+    "topics": [
+     "open-weights",
+     "llm"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c31d58e183304f23",
+   "url": "https://www.techmeme.com/270101/p17#a270101p17",
+   "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+   "content_text": "Dan Wang : Tech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more — I've begun to ask my friends what they think AI knows about them. Do the models know as much as a…",
+   "date_published": "2027-01-02T03:40:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-58da0060",
+    "importance": 27,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "aad3c87049d759eb",
+   "url": "https://egirisim.com/2027/01/02/doosan-robotics-nvidia-ile-gelistirdigi-zimparalama-robotunu-ces-2027de-tanitacak/",
+   "title": "Doosan Robotics, NVIDIA ile geliştirdiği zımparalama robotunu CES 2027’de tanıtacak",
+   "content_text": "Agentic Sanding sistemi, otomobil kapısında işaretlenen alanları zımparalayacak, yüzey kalitesini kontrol edecek ve gerekirse işlemi tekrarlayacak.",
+   "date_published": "2027-01-02T03:27:42Z",
+   "authors": [
+    {
+     "name": "Egirisim"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "agents",
+    "NVIDIA"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-1a5057c2",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "turkey",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "803c356ea37b6521",
+   "url": "https://pandaily.com/ant-group-llada3-live-full-duplex-speech-model-open-source",
+   "title": "Ant Group Open-Sources LLaDA3.0-Live, a Full-Duplex Speech Model That Delegates Tasks",
+   "content_text": "Ant Group's Inclusion AI, AntAfu and Venus Team open-sourced LLaDA3.0-Live, a 7.9B full-duplex speech model for Chinese, English and nine dialects that can delegate tasks.",
+   "date_published": "2027-01-02T01:55:38Z",
+   "authors": [
+    {
+     "name": "Pandaily"
+    }
+   ],
+   "tags": [
+    "product",
+    "china"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-ea183f23",
+    "importance": 17,
+    "breaking": false,
+    "kind": "product",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "afdbcf2f52593757",
+   "url": "https://pandaily.com/deepseek-harness-v0-4-1-alpha-2-image-search-session-deletion",
+   "title": "DeepSeek Harness v0.4.1-alpha.2 Adds Image Search, Session Deletion and Sidebar File Editing",
+   "content_text": "DeepSeek Harness v0.4.1-alpha.2, a pre-release, adds text and image-based image search with thumbnails, session deletion that cleans up subagents, and sidebar UTF-8 file editing.",
+   "date_published": "2027-01-02T01:55:14Z",
+   "authors": [
+    {
+     "name": "Pandaily"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "tools",
+    "DeepSeek"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-581664cf",
+    "importance": 17,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "DeepSeek"
+    ],
+    "models": [],
+    "topics": [
+     "china",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "f40ca2145dcb27ff",
+   "url": "https://pandaily.com/huawei-cloud-rsi-for-infra-ascend-multi-agent-operator-tuning",
+   "title": "Huawei Cloud Unveils RSI for Infra, Using AI Agents to Tune Ascend Operators",
+   "content_text": "Huawei Cloud introduced RSI for Infra, a multi-agent system for tuning Ascend operators, and says it cut DeepSeek-V4.1-Flash single-step decode latency by 49.4%.",
+   "date_published": "2027-01-02T01:55:14Z",
+   "authors": [
+    {
+     "name": "Pandaily"
+    }
+   ],
+   "tags": [
+    "model-release",
+    "china",
+    "llm",
+    "tools",
+    "agents",
+    "DeepSeek"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-39e1c855",
+    "importance": 40,
+    "breaking": false,
+    "kind": "model-release",
+    "companies": [
+     "DeepSeek"
+    ],
+    "models": [
+     "DeepSeek-v4.1-Flash"
+    ],
+    "topics": [
+     "china",
+     "llm",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "cced109a80ae19b1",
+   "url": "https://www.techmeme.com/270101/p16#a270101p16",
+   "title": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
+   "content_text": "Erika Kinetz / Associated Press : How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media — Trapped in a scam compound in Cambodia, the man was running out of time. A colleague had…",
+   "date_published": "2027-01-02T01:40:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-05ba0906",
+    "importance": 26,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "china",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "58313cad2827bf1f",
+   "url": "https://openaudible.org/",
+   "title": "OpenAudible has been discontinued",
+   "content_text": "83 points · 35 comments on Hacker News",
+   "date_published": "2027-01-02T00:52:42Z",
+   "authors": [
+    {
+     "name": "Hacker News: OpenAI (50+ points)"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-6dacf63a",
+    "importance": 28,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ca07ed9e350d65ff",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "content_text": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your…",
+   "date_published": "2027-01-01T23:58:18Z",
+   "authors": [
+    {
+     "name": "Simon Willison"
+    }
+   ],
+   "tags": [
+    "funding",
+    "funding",
+    "tools",
+    "agents",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-bb6ea8b3",
+    "importance": 28,
+    "breaking": false,
+    "kind": "funding",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "funding",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "541102c366f2fb13",
+   "url": "https://www.techmeme.com/270101/p15#a270101p15",
+   "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+   "content_text": "The Guardian : China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent…",
+   "date_published": "2027-01-01T23:50:02Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "policy",
+    "china",
+    "regulation",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-168ede2b",
+    "importance": 26,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "regulation",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "9e4442ce170ee472",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13897",
+   "title": "llama.cpp release b13897",
+   "content_text": "gguf-py : check all four tensor dimensions in the PTQ1_0 CLI round tr…",
+   "date_published": "2027-01-01T22:43:51Z",
+   "authors": [
+    {
+     "name": "llama.cpp releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "Meta"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-8977b2f8",
+    "importance": 16,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Meta"
+    ],
+    "models": [],
+    "topics": [
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "bca42586c1180adb",
+   "url": "https://www.techmeme.com/270101/p14#a270101p14",
+   "title": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+   "content_text": "Todd Bishop / GeekWire : PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in…",
+   "date_published": "2027-01-01T22:10:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "funding",
+    "funding"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-367d7f1a",
+    "importance": 33,
+    "breaking": false,
+    "kind": "funding",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "funding"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8091b7a6b48478e2",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "content_text": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the…",
+   "date_published": "2027-01-01T21:08:31Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-f68268d5",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "87912ea1744d3a71",
+   "url": "https://www.techmeme.com/270101/p13#a270101p13",
+   "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+   "content_text": "Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our…",
+   "date_published": "2027-01-01T20:45:45Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "model-release",
+    "llm",
+    "open-weights",
+    "tools"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-14fa4f31",
+    "importance": 25,
+    "breaking": false,
+    "kind": "model-release",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "llm",
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e20a479663091c0a",
+   "url": "https://shiftdelete.net/claude-sohbet-basliklari-sift",
+   "title": "Claude sohbetleri başka şirkete gönderildi! Ortalık karıştı!",
+   "content_text": "Anthropic'e göre web ve masaüstü uygulamasındaki proje ve artifact başlıkları da paylaşıldı, bazı durumlarda mobil konum bilgisi de gitti. Sohbetlerin tam içeriği ise aktarılmadı.",
+   "date_published": "2027-01-01T20:44:09Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-fa9bb490",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e16b3b97f0a0355e",
+   "url": "https://shiftdelete.net/poco-x3-pro-nvidia-geforce-gtx-1650-baglandi",
+   "title": "Poco X3 Pro'ya Nvidia GeForce GTX 1650 bağlandı",
+   "content_text": "Brezilyalı bir YouTube kanalı, OCuLink ile bağladığı masaüstü ekran kartıyla telefonda yedi bilgisayar oyunu çalıştırdı. Testler sırasında telefonun bataryası şişti.",
+   "date_published": "2027-01-01T19:56:10Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "NVIDIA"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-1bee9716",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "df4c3564a7236319",
+   "url": "https://www.techmeme.com/270101/p12#a270101p12",
+   "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+   "content_text": "The Verge : A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York — As of today, AI and social media users in many states are living under new rules meant to limit online…",
+   "date_published": "2027-01-01T19:15:36Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "chips",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-0ec18dad",
+    "importance": 25,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "chips",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "6267ed62a8067cbc",
+   "url": "https://www.donanimhaber.com/yapay-zek-bilgisayarlarin-artis--214914",
+   "title": "Bellek krizine rağmen yapay zekâ bilgisayarlarının sayısı artıyor",
+   "content_text": "Önce Chuwi markası şimdi de Geekom markası yerel olarak büyük dil modeli çalıştırmak isteyenler için 192GB RAM bellekli mini iş istasyonları geliştiriyor.",
+   "date_published": "2027-01-01T18:30:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-cb854956",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "6c7f2ef3236fdfa8",
+   "url": "https://www.techmeme.com/270101/p11#a270101p11",
+   "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+   "content_text": "Cheyenne MacDonald / Engadget : AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 — The AI notetaking company said it is notifying affected customers by email. — Keep up…",
+   "date_published": "2027-01-01T18:01:42Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e042dfc6",
+    "importance": 25,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8506c5a513ecf5bc",
+   "url": "https://www.donanimhaber.com/hali-icin-en-iyi-robot-supurge-hangisi-iste-onemli-ozellikler--214811",
+   "title": "Halılı evler için robot süpürge seçimi: Emiş, fırça ve halı algılama neden önemli?",
+   "content_text": "Robot süpürgeler halıyı iyi temizler ancak doğru modeli seçmek önemli. Peki, halı saçağına, püskülüne takılır mı derdi olmadan halı temizleme özelliği olan en iyi robot süpürge hangisi?",
+   "date_published": "2027-01-01T18:00:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-a6fdb591",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ade22c93c6bf0985",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "content_text": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "date_published": "2027-01-01T18:00:00Z",
+   "authors": [
+    {
+     "name": "TechCrunch AI"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-41d46d0b",
+    "importance": 7,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "11f4cb7b7a2aa65c",
+   "url": "https://www.techmeme.com/270101/p10#a270101p10",
+   "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+   "content_text": "Claude Support : Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases — We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a…",
+   "date_published": "2027-01-01T17:35:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-1e1d69d6",
+    "importance": 24,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [
+     "Claude Chat"
+    ],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "729978d8c6c4b6b3",
+   "url": "https://www.donanimhaber.com/jeotermal-enerji-2027-de-sebekeleri-degistirmeye-hazirlaniyor--214915",
+   "title": "Jeotermal enerji 2027'de elektrik şebekesini değiştirmeye hazırlanıyor",
+   "content_text": "Jeotermal enerji, derin sondaj ve yeni nesil teknolojilerle büyük bir dönüşüme hazırlanıyor. Yapay zeka veri merkezlerinin artan elektrik ihtiyacı, 2027'de sektöre ivme kazandırabilir.",
+   "date_published": "2027-01-01T17:30:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-77961fd5",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "876d8d407bebe6a0",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "content_text": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for…",
+   "date_published": "2027-01-01T17:12:50Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "other",
+    "tools",
+    "agents",
+    "Microsoft"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-81d0f784",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Microsoft"
+    ],
+    "models": [],
+    "topics": [
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "774bc38cec7a6169",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "content_text": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported…",
+   "date_published": "2027-01-01T16:56:47Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "other",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-3e9fed47",
+    "importance": 16,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [
+     "Claude Chat"
+    ],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b7648474b38efe58",
+   "url": "https://www.techmeme.com/270101/p9#a270101p9",
+   "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+   "content_text": "Financial Times : Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity” — Incoming US House speaker tells FT that the priority should be the ‘safety of the American people…",
+   "date_published": "2027-01-01T16:45:31Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e7ccff28",
+    "importance": 24,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "324ca17cfe05dd21",
+   "url": "https://www.donanimhaber.com/openai-einstein-fiziginde-57-yillik-varsayimi-curutmus-olabilir--214917",
+   "title": "OpenAI, Einstein evrenini sarsabilir: Kara delikler her şeyi gizleyemiyor mu?",
+   "content_text": "OpenAI, 55 araştırma makalesiyle Einstein'ın genel görelilik kuramına meydan okuyan sonuçlar ortaya koydu. Şirket, kara deliklerin tekillikleri her zaman gizleyemeyeceğini öne sürüyor.",
+   "date_published": "2027-01-01T16:30:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "OpenAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-a820c132",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a05b6876dbcfe96a",
+   "url": "https://www.techmeme.com/270101/p8#a270101p8",
+   "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+   "content_text": "Daniel Arkin / NBC News : Virginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard — Virginia is the fifth state this month to declare a state of emergency in direct response…",
+   "date_published": "2027-01-01T16:15:46Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-69ee739c",
+    "importance": 24,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "a65097ebd5938602",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
+   "title": "llama.cpp release b13886",
+   "content_text": "CUDA: add an MMQ kernel for Q4_K and Q5_K MoE experts ( #36297 )",
+   "date_published": "2027-01-01T16:05:27Z",
+   "authors": [
+    {
+     "name": "llama.cpp releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "chips",
+    "Meta"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-9e3d7c02",
+    "importance": 16,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Meta"
+    ],
+    "models": [],
+    "topics": [
+     "open-weights",
+     "tools",
+     "chips"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "379955e60762ace5",
+   "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885",
+   "title": "llama.cpp release b13885",
+   "content_text": "mtmd : limit audio duration in helper decode ( #36168 ) mtmd : limit audio duration in helper decode Reject audio longer than audio_max_seconds (default 600) before allocating the PCM buffer. Assisted-by: deepseek-v4.1-flash mtmd : raise default audio duration limit…",
+   "date_published": "2027-01-01T15:03:41Z",
+   "authors": [
+    {
+     "name": "llama.cpp releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "china",
+    "Meta"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-d591ff80",
+    "importance": 24,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Meta"
+    ],
+    "models": [
+     "DeepSeek-v4.1-Flash"
+    ],
+    "topics": [
+     "open-weights",
+     "tools",
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "4df562cedcf0d761",
+   "url": "https://shiftdelete.net/meta-muse-charm-inceleme-video",
+   "title": "Meta Muse Charm'ı satın alıp denedik",
+   "content_text": "Meta'nın yapay zeka ajanı Muse için yaptığı Muse Charm'ı ABD'den satın aldık. Kurulumundan e-posta okumaya kadar neler yapabildiğini ve telefonun yerini alıp alamayacağını anlattık.",
+   "date_published": "2027-01-01T15:00:00Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Meta"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-80faae1e",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Meta"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c4373aa06eaec792",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "content_text": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8…",
+   "date_published": "2027-01-01T14:58:32Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "other",
+    "xAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-f19b878d",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "xAI"
+    ],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "4f9589003e894c9b",
+   "url": "https://www.qbitai.com/2027/01/520632.html",
+   "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "content_text": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+   "date_published": "2027-01-01T14:33:22Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-a01c8ba9",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "9e7b47fb779abeb1",
+   "url": "https://shiftdelete.net/google-ai-modu-nedir-nasil-kullanilir",
+   "title": "Google AI Modu nedir, nasıl açılır, ücretsiz mi?",
+   "content_text": "Google'ın yapay zekalı arama deneyimi Türkçe kullanılabiliyor. AI Modu'nu açmanın yolları, ücretli modeller ve geçmişi silme adımları bu rehberde.",
+   "date_published": "2027-01-01T14:29:52Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Google"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-3e5d4c73",
+    "importance": 9,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Google"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "359963fc07112fad",
+   "url": "https://www.technopat.net/2027/01/01/msi-katana-18-hx-a14wx/",
+   "title": "MSI’dan 18 inçlik yeni 300 Hz oyuncu laptopu!",
+   "content_text": "MSI, Katana oyuncu laptopu serisine 18 inç ekranlı yeni bir model ekledi. Global olarak duyurulan Katana 18 HX A14WX, Intel Core HX serisi işlemcileri ve Nvidia GeForce RTX 50 serisi ekran kartlarını bir araya getiriyor. 80 Wh kapasiteli bataryayla gelen cihazda 300 Hz yenileme…",
+   "date_published": "2027-01-01T13:45:00Z",
+   "authors": [
+    {
+     "name": "Technopat"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "NVIDIA"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-6d995a54",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "NVIDIA"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "205c5306c3393af2",
+   "url": "https://www.donanimhaber.com/robot-supurgede-anti-tangle-teknolojisi-sac-dolanmasina-cozum--214818",
+   "title": "Fırçaya dolanan saçlar: Robot süpürge seçerken fırça tasarımı neden önemli?",
+   "content_text": "Saç dökülmesi küçük bir sorun gibi görünse de zamanla ev temizliğini zorlaştırabiliyor. Dolanma önleyici (anti-tangle) fırçalara sahip robot süpürgeler bunun üstesinden geliyor.",
+   "date_published": "2027-01-01T13:30:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-82e630cb",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "1f48316b6bed3d0f",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "title": "Meet the new tech laws of 2027",
+   "content_text": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…",
+   "date_published": "2027-01-01T13:00:00Z",
+   "authors": [
+    {
+     "name": "The Verge AI"
+    }
+   ],
+   "tags": [
+    "policy",
+    "regulation",
+    "safety"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-3328a06a",
+    "importance": 15,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "regulation",
+     "safety"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "80d8ecc3c57508b8",
+   "url": "https://www.donanimhaber.com/tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi--214921",
+   "title": "Tesla Optimus Gen 3 sahaya çıktı: İnsansı robotlar futbol oynadı",
+   "content_text": "Tesla, Optimus Gen 3 insansı robotlarının futbol oynadığı yeni görüntüleri paylaştı. Robotların tüm hareketleri uzaktan kontrol olmadan, kendi sensörleri ve yapay zeka sistemleriyle gerçekleştirildi.",
+   "date_published": "2027-01-01T13:00:00Z",
+   "authors": [
+    {
+     "name": "DonanimHaber"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-b855be2a",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c41d23c12a5285a4",
+   "url": "https://www.scmp.com/opinion/china-opinion/article/3379798/us-ai-models-are-pulling-ahead-beijing-still-has-edge",
+   "title": "US AI models are pulling ahead, but Beijing still has an edge",
+   "content_text": "AI models from the US are again pulling ahead of their Chinese counterparts. Two years ago, DeepSeek made headlines around the world when its R1 model matched OpenAI’s o1 on several reasoning tests. By July 2026, the strongest Chinese model (Moonshot AI’s Kimi K3) was within…",
+   "date_published": "2027-01-01T12:30:06Z",
+   "authors": [
+    {
+     "name": "SCMP Tech"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "DeepSeek",
+    "Moonshot",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-006695ce",
+    "importance": 24,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "DeepSeek",
+     "Moonshot",
+     "OpenAI"
+    ],
+    "models": [
+     "Kimi K3"
+    ],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "f225b9e65f087775",
+   "url": "https://shiftdelete.net/grok-5-beta-yayinlandi-kimler-kullanabilir",
+   "title": "Grok 5 beta sürümü yayınlandı",
+   "content_text": "Yeni model şimdilik başvuru formu ve seçilen kurumsal ekiplerle sınırlı. Aylık 200 dolarlık Ultra abonelerine yakında açılacak, API fiyatlarında ise beta süresince yüzde 50 indirim var.",
+   "date_published": "2027-01-01T12:26:08Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "tools",
+    "xAI"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-3b92cc3a",
+    "importance": 17,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "xAI"
+    ],
+    "models": [
+     "Grok 5"
+    ],
+    "topics": [
+     "turkey",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "550e3215fabaa910",
+   "url": "https://shiftdelete.net/iphone-18-render-goruntuleri-dynamic-island-9-gb-ram",
+   "title": "iPhone 18 render görüntüleri ortaya çıktı",
+   "content_text": "Sızan görüntülerde iki kamera doğrudan arka cama yerleşiyor. Standart modelin 9 GB RAM ile gelmesi ise en gelişmiş Siri AI modelini dışarıda bırakabilir.",
+   "date_published": "2027-01-01T12:01:48Z",
+   "authors": [
+    {
+     "name": "ShiftDelete.Net"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-43373d6e",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "5085c481458e89d5",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "content_text": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "date_published": "2027-01-01T12:00:59Z",
+   "authors": [
+    {
+     "name": "Ars Technica AI"
+    }
+   ],
+   "tags": [
+    "other"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-d93189a2",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "bf3947b2a988936c",
+   "url": "https://www.techmeme.com/270101/p6#a270101p6",
+   "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
+   "content_text": "Huizhong Wu / Associated Press : A draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled by the government — China released a draft proposal Friday for a new comprehensive law addressing the use…",
+   "date_published": "2027-01-01T11:00:59Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "china",
+    "tools"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-0e10c7a4",
+    "importance": 23,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "9658990ff143cd21",
+   "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+   "title": "Ollama v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+   "content_text": "Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.",
+   "date_published": "2027-01-01T10:59:28Z",
+   "authors": [
+    {
+     "name": "Ollama releases"
+    }
+   ],
+   "tags": [
+    "tool",
+    "open-weights",
+    "tools",
+    "Ollama"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-a8bae15d",
+    "importance": 15,
+    "breaking": false,
+    "kind": "tool",
+    "companies": [
+     "Ollama"
+    ],
+    "models": [],
+    "topics": [
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "ff673f04982c9b91",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "content_text": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled…",
+   "date_published": "2027-01-01T09:01:47Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "product",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-023f78b8",
+    "importance": 15,
+    "breaking": false,
+    "kind": "product",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "689185940118f895",
+   "url": "https://www.qbitai.com/2027/01/520618.html",
+   "title": "把AI训疯的研究，顶会ICLR给全满分",
+   "content_text": "岁月静好的数据也能训出“降临派”AI。",
+   "date_published": "2027-01-01T08:24:00Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-756255e6",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "555bff9deb72fba0",
+   "url": "https://www.qbitai.com/2027/01/520603.html",
+   "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+   "content_text": "16张卡单月抠出10万利润",
+   "date_published": "2027-01-01T08:22:55Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-b2e0c884",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "48810b28faad22a3",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "content_text": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic…",
+   "date_published": "2027-01-01T08:01:11Z",
+   "authors": [
+    {
+     "name": "The Decoder"
+    }
+   ],
+   "tags": [
+    "other",
+    "Anthropic"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-4556e024",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e165d82471cadbc5",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models",
+   "title": "China’s lifestyle app Rednote quietly makes AI push with Dots models",
+   "content_text": "Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration. But on Hugging Face, its open-source AI models have quietly amassed nearly 11 million downloads, making the Shanghai-based firm an unlikely participant in the global…",
+   "date_published": "2027-01-01T08:00:10Z",
+   "authors": [
+    {
+     "name": "SCMP Tech"
+    }
+   ],
+   "tags": [
+    "product",
+    "china",
+    "open-weights",
+    "tools",
+    "Hugging Face"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-08138c0f",
+    "importance": 15,
+    "breaking": false,
+    "kind": "product",
+    "companies": [
+     "Hugging Face"
+    ],
+    "models": [],
+    "topics": [
+     "china",
+     "open-weights",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "54201d420c0a4356",
+   "url": "https://www.qbitai.com/2027/01/520542.html",
+   "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+   "content_text": "刚道歉又翻车了……",
+   "date_published": "2027-01-01T07:36:24Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-bdc1a862",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "0923d16644890fed",
+   "url": "https://www.qbitai.com/2027/01/520518.html",
+   "title": "OpenAI也在偷偷回传用户隐私数据……",
+   "content_text": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+   "date_published": "2027-01-01T07:35:00Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-07493270",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c8b6bd107c05527d",
+   "url": "https://www.qbitai.com/2027/01/520502.html",
+   "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+   "content_text": "每天摄入的热量少了，身体里的什么变了？",
+   "date_published": "2027-01-01T07:33:15Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-248c309d",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "09adb0de84bb283d",
+   "url": "https://www.qbitai.com/2027/01/520456.html",
+   "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+   "content_text": "Siri这下怕是真要提前退休了。",
+   "date_published": "2027-01-01T07:31:09Z",
+   "authors": [
+    {
+     "name": "QbitAI (Chinese)"
+    }
+   ],
+   "tags": [
+    "other",
+    "china"
+   ],
+   "language": "zh",
+   "_ai_news": {
+    "cluster": "c-d402dee4",
+    "importance": 15,
+    "breaking": false,
+    "kind": "other",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "e9ef8d3213c9b7d8",
+   "url": "https://www.techmeme.com/270101/p4#a270101p4",
+   "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+   "content_text": "Cade Metz / New York Times : Many longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems — - - 1.2k — This fall, researchers inside OpenAI changed the way they explored some of the…",
+   "date_published": "2027-01-01T07:30:01Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "other",
+    "research",
+    "tools",
+    "agents",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-1836e70c",
+    "importance": 23,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "research",
+     "tools",
+     "agents"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "32cc0a7aa8e26327",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "content_text": "972 points · 2 comments on Hacker News",
+   "date_published": "2027-01-01T07:21:10Z",
+   "authors": [
+    {
+     "name": "Hacker News: OpenAI (50+ points)"
+    }
+   ],
+   "tags": [
+    "other",
+    "tools",
+    "OpenAI"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-57535a12",
+    "importance": 35,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "OpenAI"
+    ],
+    "models": [],
+    "topics": [
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "78429cf2047b3e2f",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-kullanici-verilerinin-korunmasina-iliskin-yasanan-sorunlar-nedeniyle-ozur-diledi/4177689",
+   "title": "Anthropic, kullanıcı verilerinin korunmasına ilişkin yaşanan sorunlar nedeniyle özür diledi",
+   "content_text": "ABD merkezli yapay zeka şirketi Anthropic, kullanıcı verilerinin korunması ve dolandırıcılığın önlenmesine yönelik sistemlerinde tespit edilen hatalar nedeniyle özür dileyerek veri toplama uygulamalarını gözden geçireceğini bildirdi.",
+   "date_published": "2027-01-01T07:06:42Z",
+   "authors": [
+    {
+     "name": "Anadolu Ajansi Bilim-Teknoloji"
+    }
+   ],
+   "tags": [
+    "other",
+    "turkey",
+    "Anthropic"
+   ],
+   "language": "tr",
+   "_ai_news": {
+    "cluster": "c-941c07ea",
+    "importance": 8,
+    "breaking": false,
+    "kind": "other",
+    "companies": [
+     "Anthropic"
+    ],
+    "models": [],
+    "topics": [
+     "turkey"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "2e920f34c0a303ca",
+   "url": "https://www.techmeme.com/270101/p3#a270101p3",
+   "title": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+   "content_text": "Collin Binkley / Associated Press : Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years — President Donald Trump has signed a bill that will ban Chinese vehicles from the…",
+   "date_published": "2027-01-01T06:55:04Z",
+   "authors": [
+    {
+     "name": "Techmeme"
+    }
+   ],
+   "tags": [
+    "policy",
+    "china",
+    "regulation"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-9be49cfb",
+    "importance": 23,
+    "breaking": false,
+    "kind": "policy",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "china",
+     "regulation"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "3e1a63f97017a8af",
+   "url": "https://arxiv.org/abs/2612.49345",
+   "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
+   "content_text": "Post-training for large language models (LLMs) usually relies on external supervision signals from stronger teacher models, reward models, or output verifiers. In this paper, we ask if a single model $\\pi_\\theta$ can drive its own improvement by judging the quality of its own…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-db4fd52b",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "4faffcd09e720007",
+   "url": "https://arxiv.org/abs/2612.49352",
+   "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+   "content_text": "Reinforcement learning with verifiable rewards (RLVR) is a standard way to improve language models at math. A common setup trains a base model (one never taught to chat) while showing it every problem inside a chat template (special markers that present the problem as a user…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-e83b47b1",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "573e0a61df8177f8",
+   "url": "https://arxiv.org/abs/2612.50619",
+   "title": "Sycophancy as Reweighting: An Interpretable Model of How LLMs Yield to Users",
+   "content_text": "LLM sycophancy refers to the tendency of large language models (LLMs) to change their answers to agree with users. Due to the stochastic nature of LLM outputs, sycophancy itself is probabilistic. In particular, our preliminary analysis reveals that LLM sycophancy is anchored to…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-c0258baa",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "76b7fc43068081aa",
+   "url": "https://arxiv.org/abs/2612.49387",
+   "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+   "content_text": "We measure how often a clinical language model changes its answer when a demographic detail with no diagnostic value is added to a question. MedBias-CF is a set of paired exam questions in English (280 cases from MedQA-USMLE) and French (612 cases from MediQAl). Filters remove…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-8b66327f",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "8925a78813741278",
+   "url": "https://arxiv.org/abs/2612.50633",
+   "title": "EasyMem: Making Long-Term Conversational Memory Easier for Smaller Language Models",
+   "content_text": "Existing conversational memory architectures rely heavily on strong LLMs for history rewriting, retrieval planning, and exact reasoning. This dependence creates a sharp mismatch when one smaller local model must handle both memory construction and question answering. Across ten…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-095d2cb9",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b17bef939d5f8a5a",
+   "url": "https://arxiv.org/abs/2612.50644",
+   "title": "What Benchmarks Measure and What They Miss: LLM Evaluation as Technical and Governance Infrastructure",
+   "content_text": "As Large Language Models (LLMs) become more capable and are increasingly used in practical applications, reliable evaluation becomes more important. Benchmarks are the main method used to compare models across commonsense reasoning, knowledge, mathematics, summarization…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-df369af8",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "b3c7cf7a548b90ae",
+   "url": "https://arxiv.org/abs/2612.50885",
+   "title": "Mentioned Is Not Requested: An Action Gate for the JARVIS Desktop Assistant",
+   "content_text": "A user tells a computer, \"Lock the screen, wait, no don't\", and it locks anyway. Another asks, \"How do I turn on Bluetooth?\", and instead of explaining, the assistant switches Bluetooth on. In both cases the assistant understood which feature was being talked about. What it…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "tools"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-b4689d8f",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research",
+     "tools"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c56849db6e268baa",
+   "url": "https://arxiv.org/abs/2612.49645",
+   "title": "Values Drift, Stories Converge: Value Reconstruction and Convergence in Recursive LLM Story Adaptation",
+   "content_text": "Can large language models faithfully transmit the values embedded in traditional stories when adapting them repeatedly for different audiences? We address this question by proposing Multi-round, Audience-conditioned Recursive Story Adaptation (MARS), which combines three…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-96841626",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "c6773cccbc13460e",
+   "url": "https://arxiv.org/abs/2612.49677",
+   "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+   "content_text": "On-policy distillation (OPD) from larger reasoning teachers is widely expected to strengthen small language models. We audit short-horizon ($<12\\%$ epoch), finite-budget (1k-4k tokens), strict-$\\langle/\\mathrm{think}\\rangle$ post-training on Qwen3 (0.6B-8B) and diagnose…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-102b49a5",
+    "importance": 4,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [
+     "Qwen 3"
+    ],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "cdda6333c0003eab",
+   "url": "https://arxiv.org/abs/2612.49560",
+   "title": "Predicting Japanese Reading Behavior with 105 N-gram Models and Four Neural Language Models: Training Data, Perplexity, and Reading Stage",
+   "content_text": "Does a language model that predicts the next word more accurately also predict how people read more accurately? I investigate this question using eye movements from 29 readers of 64 Japanese newspaper articles. First, I train 105 n-gram language models by varying the length of…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research",
+    "Perplexity"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-69274707",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [
+     "Perplexity"
+    ],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  },
+  {
+   "id": "fca7095767a54bc3",
+   "url": "https://arxiv.org/abs/2612.49539",
+   "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+   "content_text": "Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have…",
+   "date_published": "2027-01-01T05:00:00Z",
+   "authors": [
+    {
+     "name": "arXiv cs.CL (LLM-filtered)"
+    }
+   ],
+   "tags": [
+    "paper",
+    "research"
+   ],
+   "language": "en",
+   "_ai_news": {
+    "cluster": "c-21f6e7f7",
+    "importance": 0,
+    "breaking": false,
+    "kind": "paper",
+    "companies": [],
+    "models": [],
+    "topics": [
+     "research"
+    ],
+    "alsoIn": []
+   }
+  }
+ ]
+}

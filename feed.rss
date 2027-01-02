@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>AI News Tracker: top stories</title>
+  <link>https://0xmortuex.github.io/ai-news-tracker/</link>
+  <description>The highest-scoring AI stories of the last 3 days, one entry per story. Title, link and a short excerpt only.</description>
+  <language>en</language>
+  <lastBuildDate>Sat, 02 Jan 2027 09:59:31 GMT</lastBuildDate>
+  <generator>ai-news-tracker/stories-1</generator>
+  <atom:link href="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Grok 5 and River-1-Base</title>
+    <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-14e7e37d</guid>
+    <pubDate>Thu, 31 Dec 2026 23:33:36 GMT</pubDate>
+    <description>4 sources: Techmeme, Simon Willison, Latent Space, The Decoder. It&apos;s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Anthropic</category>
+    <category>OpenAI</category>
+    <category>xAI</category>
+    <category>Grok 5</category>
+  </item>
+  <item>
+    <title>New model on Hugging Face: nvidia/gr00t2-robodojo</title>
+    <link>https://huggingface.co/nvidia/gr00t2-robodojo</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-42288a35</guid>
+    <pubDate>Sat, 02 Jan 2027 04:00:19 GMT</pubDate>
+    <description>Hugging Face: NVIDIA models. robotics · 2 likes · 0 downloads</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Hugging Face</category>
+    <category>NVIDIA</category>
+    <category>gr00t2-robodojo</category>
+  </item>
+  <item>
+    <title>Huawei Cloud Unveils RSI for Infra, Using AI Agents to Tune Ascend Operators</title>
+    <link>https://pandaily.com/huawei-cloud-rsi-for-infra-ascend-multi-agent-operator-tuning</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-39e1c855</guid>
+    <pubDate>Sat, 02 Jan 2027 01:55:14 GMT</pubDate>
+    <description>Pandaily. Huawei Cloud introduced RSI for Infra, a multi-agent system for tuning Ascend operators, and says it cut DeepSeek-V4.1-Flash single-step decode latency by 49.4%.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>DeepSeek</category>
+    <category>Huawei</category>
+    <category>DeepSeek-v4.1-Flash</category>
+  </item>
+  <item>
+    <title>China&apos;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)</title>
+    <link>https://www.techmeme.com/270101/p15#a270101p15</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-168ede2b</guid>
+    <pubDate>Fri, 01 Jan 2027 23:50:02 GMT</pubDate>
+    <description>Techmeme. The Guardian : China&apos;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)</title>
+    <link>https://www.techmeme.com/261230/p19#a261230p19</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-62340be2</guid>
+    <pubDate>Wed, 30 Dec 2026 12:35:01 GMT</pubDate>
+    <description>3 sources: Techmeme, The Decoder, Latent Space. Qwen : Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images — &amp;middot; QwenTeam丨Translations:.体中文 — Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>Alibaba</category>
+    <category>Qwen Image 3.5</category>
+  </item>
+  <item>
+    <title>Why AI isn&apos;t out to take over the world, according to a Google Deepmind researcher</title>
+    <link>https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-7639945e</guid>
+    <pubDate>Sat, 02 Jan 2027 09:46:41 GMT</pubDate>
+    <description>The Decoder. Google Deepmind&apos;s Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box&apos;s &quot;mind,&quot; we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+    <category>Google</category>
+    <category>Google DeepMind</category>
+  </item>
+  <item>
+    <title>US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)</title>
+    <link>https://www.techmeme.com/270101/p13#a270101p13</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-14fa4f31</guid>
+    <pubDate>Fri, 01 Jan 2027 20:45:45 GMT</pubDate>
+    <description>Techmeme. Arcee AI : US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we&apos;re sharing our latest pre-training results and a look at how we&apos;ve improved our…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+  </item>
+  <item>
+    <title>EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders&apos; bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)</title>
+    <link>https://www.techmeme.com/270102/p2#a270102p2</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9b53eced</guid>
+    <pubDate>Sat, 02 Jan 2027 06:01:35 GMT</pubDate>
+    <description>Techmeme. Barbara Moens / Financial Times : EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders&apos; bargaining power in negotiations with AI labs over training data — The European Commission is planning a review of the bloc&apos;s legislation to ensure…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Meet the new tech laws of 2027</title>
+    <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-3328a06a</guid>
+    <pubDate>Fri, 01 Jan 2027 13:00:00 GMT</pubDate>
+    <description>The Verge AI. As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Ollama v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)</title>
+    <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-a8bae15d</guid>
+    <pubDate>Fri, 01 Jan 2027 10:59:28 GMT</pubDate>
+    <description>Ollama releases. Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version&apos;s mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Ollama</category>
+  </item>
+  <item>
+    <title>2026 in LLMs: The year of tools in a loop</title>
+    <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-bb6ea8b3</guid>
+    <pubDate>Fri, 01 Jan 2027 23:58:18 GMT</pubDate>
+    <description>Simon Willison. 2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>funding</category>
+    <category>Anthropic</category>
+  </item>
+  <item>
+    <title>A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&apos; feeds in New York (The Verge)</title>
+    <link>https://www.techmeme.com/270101/p12#a270101p12</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-0ec18dad</guid>
+    <pubDate>Fri, 01 Jan 2027 19:15:36 GMT</pubDate>
+    <description>Techmeme. The Verge : A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&apos; feeds in New York — As of today, AI and social media users in many states are living under new rules meant to limit online…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+  </item>
+  <item>
+    <title>DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)</title>
+    <link>https://www.techmeme.com/261231/p25#a261231p25</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-6f6ce2bb</guid>
+    <pubDate>Fri, 01 Jan 2027 01:35:01 GMT</pubDate>
+    <description>Techmeme. Ashley Gold / Semafor : DNI Jay Clayton says the signatories of the White House&apos;s AI accord have hired independent firms and designated internal assurance teams to monitor AI safety — OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>safety</category>
+    <category>policy</category>
+    <category>Anthropic</category>
+    <category>Meta</category>
+    <category>OpenAI</category>
+  </item>
+  <item>
+    <title>Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development &quot;until we can center the safety of the American people and humanity&quot; (Financial Times)</title>
+    <link>https://www.techmeme.com/270101/p9#a270101p9</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-e7ccff28</guid>
+    <pubDate>Fri, 01 Jan 2027 16:45:31 GMT</pubDate>
+    <description>Techmeme. Financial Times : Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity” — Incoming US House speaker tells FT that the priority should be the ‘safety of the American people…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>safety</category>
+  </item>
+  <item>
+    <title>Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate</title>
+    <link>https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-81d0f784</guid>
+    <pubDate>Fri, 01 Jan 2027 17:12:50 GMT</pubDate>
+    <description>The Decoder. Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft&apos;s research shows how a single attacker can put AI agents to work for…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>pricing</category>
+    <category>Microsoft</category>
+  </item>
+  <item>
+    <title>Ollama v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)</title>
+    <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-71c8b4f8</guid>
+    <pubDate>Thu, 31 Dec 2026 23:15:50 GMT</pubDate>
+    <description>Ollama releases. Backspace removed the last byte of the filter, so deleting a multi-byte character left invalid UTF-8 behind and took several presses to clear. Remove the last rune in both the single and multi selectors.</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>release</category>
+    <category>tooling</category>
+    <category>Ollama</category>
+  </item>
+  <item>
+    <title>llama.cpp release b13898: cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454)</title>
+    <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13898</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-a92ef209</guid>
+    <pubDate>Sat, 02 Jan 2027 06:12:31 GMT</pubDate>
+    <description>llama.cpp releases. cuda : support non-contiguous I64 in ggml_cuda_cpy vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64) Co-authored-by: fokinfs fokinfs@student.bmstu.ru</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>tooling</category>
+    <category>Meta</category>
+    <category>NVIDIA</category>
+    <category>llama.cpp</category>
+  </item>
+  <item>
+    <title>Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI&apos;s first push for more efficient AI training</title>
+    <link>https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-f19b878d</guid>
+    <pubDate>Fri, 01 Jan 2027 14:58:32 GMT</pubDate>
+    <description>The Decoder. The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>pricing</category>
+    <category>xAI</category>
+  </item>
+  <item>
+    <title>Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)</title>
+    <link>https://www.techmeme.com/270102/p4#a270102p4</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-be7990e2</guid>
+    <pubDate>Sat, 02 Jan 2027 07:31:09 GMT</pubDate>
+    <description>Techmeme. Joshua Franklin / Financial Times : Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats — Salaries stretch into millions of dollars as demand soars for protection…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>A look at RedNote&apos;s quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)</title>
+    <link>https://www.techmeme.com/270102/p3#a270102p3</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-a8299ec3</guid>
+    <pubDate>Sat, 02 Jan 2027 06:35:00 GMT</pubDate>
+    <description>Techmeme. South China Morning Post : A look at RedNote&apos;s quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more — Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>product</category>
+  </item>
+  <item>
+    <title>Failed Jailbreaks Can Still Break Your LLM</title>
+    <link>https://arxiv.org/abs/2612.49454</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-065b6a18</guid>
+    <pubDate>Sat, 02 Jan 2027 05:00:00 GMT</pubDate>
+    <description>arXiv cs.LG (LLM-filtered). Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>paper</category>
+    <category>safety</category>
+    <category>research</category>
+  </item>
+  <item>
+    <title>xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)</title>
+    <link>https://www.techmeme.com/261231/p14#a261231p14</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-553b8edd</guid>
+    <pubDate>Thu, 31 Dec 2026 18:54:34 GMT</pubDate>
+    <description>Techmeme. River AI : xAI co-founder Igor Babuschkin&apos;s River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window — Open-Weight Pretraining Beyond Frontier Efficiency — Today we are releasing River-1-Base, a…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>model-release</category>
+    <category>release</category>
+    <category>xAI</category>
+  </item>
+  <item>
+    <title>Tech analyst Dan Wang reflects on becoming &quot;illegible&quot; to AI, resisting the handover of power to AI, China&apos;s tech boom amid a weak economy, US dynamism, more (Dan Wang)</title>
+    <link>https://www.techmeme.com/270101/p17#a270101p17</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-58da0060</guid>
+    <pubDate>Sat, 02 Jan 2027 03:40:01 GMT</pubDate>
+    <description>Techmeme. Dan Wang : Tech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China&apos;s tech boom amid a weak economy, US dynamism, more — I&apos;ve begun to ask my friends what they think AI knows about them. Do the models know as much as a…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>OpenAudible has been discontinued</title>
+    <link>https://openaudible.org/</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-6dacf63a</guid>
+    <pubDate>Sat, 02 Jan 2027 00:52:42 GMT</pubDate>
+    <description>Hacker News: OpenAI (50+ points). 83 points · 35 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+  </item>
+  <item>
+    <title>Codex Desktop sends raw Git diffs to analytics with analytics disabled</title>
+    <link>https://github.com/openai/codex/issues/71902</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-57535a12</guid>
+    <pubDate>Fri, 01 Jan 2027 07:21:10 GMT</pubDate>
+    <description>Hacker News: OpenAI (50+ points). 972 points · 2 comments on Hacker News</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>OpenAI</category>
+    <category>Codex</category>
+  </item>
+  <item>
+    <title>Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)</title>
+    <link>https://www.techmeme.com/270101/p3#a270101p3</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-9be49cfb</guid>
+    <pubDate>Fri, 01 Jan 2027 06:55:04 GMT</pubDate>
+    <description>Techmeme. Collin Binkley / Associated Press : Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years — President Donald Trump has signed a bill that will ban Chinese vehicles from the…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>Following a probe, China&apos;s market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt &quot;normal pricing&quot; (Aileen Chuang/Bloomberg)</title>
+    <link>https://www.techmeme.com/261231/p1#a261231p1</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-3b44bdb9</guid>
+    <pubDate>Thu, 31 Dec 2026 05:30:02 GMT</pubDate>
+    <description>Techmeme. Aileen Chuang / Bloomberg : Following a probe, China&apos;s market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt “normal pricing” — Tesla Stock Faces Rare Yearly Drop as AI, Deal Hopes Atrophy … Subscribe</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>policy</category>
+    <category>pricing</category>
+    <category>policy</category>
+  </item>
+  <item>
+    <title>China’s robotics industry eyes its ‘ChatGPT moment’ in 2027 as AI breakthroughs accelerate</title>
+    <link>https://www.scmp.com/tech/tech-trends/article/3380030/chinas-robotics-industry-eyes-its-chatgpt-moment-2027-ai-breakthroughs-accelerate</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-16b833e0</guid>
+    <pubDate>Sat, 02 Jan 2027 06:00:16 GMT</pubDate>
+    <description>SCMP Tech. For years, China’s robotics industry has wondered when its “ChatGPT moment” would arrive – the point when the underlying technology reaches a level of maturity that it triggers widespread societal adoption and generates economic value, similar to what OpenAI’s flagship AI…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>OpenAI</category>
+    <category>ChatGPT</category>
+  </item>
+  <item>
+    <title>How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)</title>
+    <link>https://www.techmeme.com/270101/p16#a270101p16</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-05ba0906</guid>
+    <pubDate>Sat, 02 Jan 2027 01:40:01 GMT</pubDate>
+    <description>Techmeme. Erika Kinetz / Associated Press : How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media — Trapped in a scam compound in Cambodia, the man was running out of time. A colleague had…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>other</category>
+    <category>OpenAI</category>
+    <category>ChatGPT</category>
+  </item>
+  <item>
+    <title>llama.cpp release b13897</title>
+    <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13897</link>
+    <guid isPermaLink="false">urn:ai-news-tracker:story:s-8977b2f8</guid>
+    <pubDate>Fri, 01 Jan 2027 22:43:51 GMT</pubDate>
+    <description>llama.cpp releases. gguf-py : check all four tensor dimensions in the PTQ1_0 CLI round tr…</description>
+    <source url="https://raw.githubusercontent.com/0xmortuex/ai-news-tracker/data/feed.rss">AI News Tracker</source>
+    <category>tool</category>
+    <category>tooling</category>
+    <category>Meta</category>
+    <category>llama.cpp</category>
+  </item>
+</channel>
+</rss>
